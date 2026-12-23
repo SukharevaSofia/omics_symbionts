@@ -1,0 +1,67 @@
+gene	layer	role	required_for	notes	product_must_match
+alaS	L2	aaRS	Ala	class II; AlaX editing domain scored separately	
+argS	L2	aaRS	Arg		
+asnS	L2	aaRS	Asn	absent is NOT a gap if gatCAB present	
+aspS	L2	aaRS	Asp	discriminating vs non-discriminating	
+cysS	L2	aaRS	Cys		
+glnS	L2	aaRS	Gln	absent is NOT a gap if gatCAB present	
+gltX	L2	aaRS	Glu	also charges tRNA-Gln in transamidation route	
+glyQ	L2	aaRS	Gly	alpha subunit; some lineages have fused glyQS	
+glyS	L2	aaRS	Gly	beta subunit	
+hisS	L2	aaRS	His		
+ileS	L2	aaRS	Ile	CP1 editing domain (Melnikov)	
+leuS	L2	aaRS	Leu	CP1 editing domain (Melnikov)	
+lysS	L2	aaRS	Lys	class II	tRNA ligase
+lysU	L2	aaRS	Lys	heat-inducible paralog; presence only	
+metG	L2	aaRS	Met		
+pheS	L2	aaRS	Phe	alpha subunit	
+pheT	L2	aaRS	Phe	beta subunit; B3/B4 editing (Melnikov)	
+proS	L2	aaRS	Pro		
+serS	L2	aaRS	Ser		
+thrS	L2	aaRS	Thr	N2 editing domain (Melnikov)	
+trpS	L2	aaRS	Trp		
+tyrS	L2	aaRS	Tyr		
+valS	L2	aaRS	Val	CP1 editing domain (Melnikov)	
+gatA	L2	indirect_charging	Gln,Asn	Asp/Glu-tRNA amidotransferase subunit A	amidotransferase
+gatB	L2	indirect_charging	Gln,Asn	subunit B	amidotransferase
+gatC	L2	indirect_charging	Gln,Asn	subunit C	amidotransferase
+fmt	L2	initiation	fMet	Met-tRNA formyltransferase	
+ybaK	L2	trans_editing	Pro	Cys-tRNA(Pro) deacylase	
+tadA	L3	anticodon_mod	I34 wobble	A34->I34; gates I34 decoding in PERMISSIVE	
+tilS	L3	anticodon_mod	AUA (Ile2)	C34->k2C34 lysidine; without it AUA is undecodable	
+mnmA	L3	anticodon_mod	s2U34	2-thio; restricts U34 to A/G in 2-fold boxes	
+mnmE	L3	anticodon_mod	cmnm5U34	also called trmE	
+mnmG	L3	anticodon_mod	cmnm5U34	also called gidA	
+mnmC	L3	anticodon_mod	mnm5U34	bifunctional	
+trmD	L3	anticodon_loop	m1G37	frameshift suppression; rarely lost	
+tsaB	L3	anticodon_loop	t6A37	near-universal	
+tsaC	L3	anticodon_loop	t6A37	also sua5	
+tsaD	L3	anticodon_loop	t6A37	also gcp	
+tsaE	L3	anticodon_loop	t6A37		
+miaA	L3	anticodon_loop	i6A37		
+miaB	L3	anticodon_loop	ms2i6A37		
+tgt	L3	anticodon_mod	Q34	queuosine salvage	
+queA	L3	anticodon_mod	Q34		
+queC	L3	anticodon_mod	Q34	de novo	
+queD	L3	anticodon_mod	Q34	de novo	
+queE	L3	anticodon_mod	Q34	de novo	
+queF	L3	anticodon_mod	Q34	de novo	
+queG	L3	anticodon_mod	Q34	epoxyqueuosine reductase	
+cmoA	L3	anticodon_mod	cmo5U34	expands U34 wobble	
+cmoB	L3	anticodon_mod	cmo5U34		
+trmL	L3	anticodon_loop	Cm34/Um34		
+truA	L3	anticodon_loop	Psi38-40		
+truB	L3	body_mod	Psi55	stability, not decoding; covariate only	
+trmFO	L3	body_mod	m5U54	covariate only	
+thiI	L3	body_mod	s4U8	covariate only	sulfurtransferase
+rnpA	L4	processing	5' maturation	RNase P protein subunit	
+rnpB	L4	processing	5' maturation	ncRNA — MUST be found with Infernal (RF00010/RF00011)	
+rnz	L4	processing	3' maturation	RNase Z / elaC	
+rnd	L4	processing	3' maturation	RNase D	
+rbn	L4	processing	3' maturation	RNase BN	
+cca	L4	processing	CCA end	CCA-adding enzyme; absent in Hodgkinia	
+pth	L4	recycling	peptidyl-tRNA release	essential in free-living	
+ssrA	L4	rescue	ribosome rescue	tmRNA — ncRNA, Infernal (RF00023)	
+smpB	L4	rescue	ribosome rescue	tmRNA partner	
+arfA	L4	rescue	ribosome rescue	alternative rescue	ribosome rescue
+arfB	L4	rescue	ribosome rescue	alternative rescue	ribosome rescue

@@ -1,0 +1,28 @@
+# Source sequencing runs for step 11, the closed-genome read check.
+#
+# Step 08 calls an outlier `supported` when its assembly could not have invented
+# the absence. For a closed single-contig chromosome that is a strong claim, but
+# it rests on the submitter's assertion of closure. This table is what lets the
+# claim be tested against the reads the assembly was built from: if a tRNA the
+# genome is said to lack turns up on a read that belongs to the organism, the
+# assembly lost it and the gap is an artifact.
+#
+# Lineage was resolved through each MAG's BioSample "derived from" link, not by
+# taking whole BioProjects: PRJEB114667 alone holds 186 Nanopore runs and
+# PRJEB86003 holds 16, and only one sample in each produced the genome here.
+#
+# Ca. Tremblaya princeps PCVAL (GCA_000220965.1) is deliberately absent.
+# Its BioProject PRJNA68831 (University of Valencia, 2011) has no runs in ENA,
+# so there is nothing to check it against. Its gap is instead corroborated the
+# other way, by the host search: Moranella encodes 33 of the 53 genes it lacks.
+#
+# gbp is the run's base count, for planning. Reads are streamed and filtered,
+# never stored whole -- see 11_read_validation.py.
+accession	organism	source_sample	run	platform	gbp
+GCA_000699475.1	Ca. Hodgkinia cicadicola	SAMN02767915	SRR1339466	illumina	1.4
+GCA_030127385.1	Ca. Phytoplasma cynodontis	SAMN04868714	SRR24654890	illumina	15.3
+GCA_030127385.1	Ca. Phytoplasma cynodontis	SAMN04868714	SRR24654889	nanopore	11.7
+GCA_988218365.1	Ca. Methylopumilus sp.	ERS23657627	ERR14789930	illumina	19.8
+GCA_988218365.1	Ca. Methylopumilus sp.	ERS23657627	ERR14822390	nanopore	28.3
+GCA_988176995.1	Ca. Acidiferrales bacterium	ERS30592693	ERR17627341	nanopore	160.0
+GCA_988178195.1	Terriglobales bacterium	ERS30592769	ERR17627423	nanopore	275.8

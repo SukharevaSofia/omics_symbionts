@@ -1,0 +1,190 @@
+gene	layer	role	model	model_type	family_type	cutoff	hmm_length	product
+alaS	L2	aaRS	TIGR00344.1	hmm	equivalog	457.05	847	alanine--tRNA ligase
+alaS	L2	aaRS	TIGR03683.1	hmm	equivalog	744.7	902	alanine--tRNA ligase
+argS	L2	aaRS	TIGR00456.1	hmm	equivalog	261.65	569	arginine--tRNA ligase
+asnS	L2	aaRS	TIGR00457.1	hmm	equivalog	342.6	455	asparagine--tRNA ligase
+asnS	L2	aaRS	NF003037.0	hmm	equivalog	414	451	asparagine--tRNA ligase
+aspS	L2	aaRS	NF003483.0	hmm	equivalog	353	438	aspartate--tRNA(Asn) ligase
+aspS	L2	aaRS	TIGR00458.1	hmm	equivalog	368.4	428	aspartate--tRNA(Asn) ligase
+aspS	L2	aaRS	TIGR00459.1	hmm	equivalog	373.85	586	aspartate--tRNA ligase
+aspS	L2	aaRS	NF001750.0	hmm	equivalog	443	590	aspartate--tRNA ligase
+cysS	L2	aaRS	TIGR00435.1	hmm	equivalog	340	466	cysteine--tRNA ligase
+glnS	L2	aaRS	TIGR00440.1	hmm	equivalog	425.8	524	glutamine--tRNA ligase
+gltX	L2	aaRS	TIGR00464.1	hmm	equivalog	289.95	470	glutamate--tRNA ligase
+gltX	L2	aaRS	TIGR00463.1	hmm	equivalog	401.75	560	glutamate--tRNA ligase
+glyQ	L2	aaRS	TIGR00388.1	hmm	equivalog_domain	361.45	293	glycine--tRNA ligase subunit alpha
+glyS	L2	aaRS	TIGR00389.1	hmm	equivalog	243.3	565	glycine--tRNA ligase
+glyS	L2	aaRS	TIGR00211.2	hmm	equivalog_domain	300	684	glycine--tRNA ligase subunit beta
+hisS	L2	aaRS	TIGR00442.1	hmm	equivalog	286.75	406	histidine--tRNA ligase
+ileS	L2	aaRS	TIGR00392.1	hmm	equivalog	621.4	861	isoleucine--tRNA ligase
+leuS	L2	aaRS	TIGR00396.1	hmm	equivalog	548.4	843	leucine--tRNA ligase
+leuS	L2	aaRS	TIGR00395.1	hmm	equivalog	648.5	938	leucine--tRNA ligase
+lysS	L2	aaRS	TIGR00467.1	hmm	equivalog	147.55	515	lysine--tRNA ligase
+lysS	L2	aaRS	TIGR00499.1	hmm	equivalog	427.6	496	lysine--tRNA ligase
+metG	L2	aaRS	NF001100.0	hmm	equivalog	587	676	methionine--tRNA ligase
+metG	L2	aaRS	NF008900.0	hmm	equivalog	598	648	methionine--tRNA ligase
+metG	L2	aaRS	TIGR00399.1	hmm	equivalog_domain	116.65	139	methionine--tRNA ligase subunit beta
+metG	L2	aaRS	TIGR00398.1	hmm	equivalog_domain	336.35	530	methionine--tRNA ligase
+pheS	L2	aaRS	TIGR00468.1	hmm	equivalog	237.45	324	phenylalanine--tRNA ligase subunit alpha
+pheS	L2	aaRS	NF003210.0	hmm	equivalog	350	496	phenylalanine--tRNA ligase subunit alpha
+pheT	L2	aaRS	TIGR00471.1	hmm	equivalog	282.65	551	phenylalanine--tRNA ligase subunit beta
+pheT	L2	aaRS	TIGR00472.1	hmm	equivalog	402.65	798	phenylalanine--tRNA ligase subunit beta
+proS	L2	aaRS	TIGR00409.1	hmm	equivalog	306.7	568	proline--tRNA ligase
+proS	L2	aaRS	TIGR00408.1	hmm	equivalog	437	475	proline--tRNA ligase
+serS	L2	aaRS	TIGR00414.1	hmm	equivalog	301.65	418	serine--tRNA ligase
+serS	L2	aaRS	TIGR00415.1	hmm	equivalog	489.55	518	serine--tRNA ligase
+thrS	L2	aaRS	TIGR00418.1	hmm	equivalog	383.65	565	threonine--tRNA ligase
+trpS	L2	aaRS	TIGR00233.1	hmm	equivalog	176.75	328	tryptophan--tRNA ligase
+tyrS	L2	aaRS	TIGR00234.1	hmm	equivalog	113.8	406	tyrosine--tRNA ligase
+valS	L2	aaRS	TIGR00422.1	hmm	equivalog	612.1	863	valine--tRNA ligase
+gatA	L2	indirect_charging	TIGR00132.1	hmm	equivalog	481.1	466	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatA
+gatB	L2	indirect_charging	TIGR00133.1	hmm	equivalog	314.8	481	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatB
+gatB	L2	indirect_charging	NF004012.0	hmm	equivalog	338	481	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatB
+gatB	L2	indirect_charging	NF004014.0	hmm	equivalog	414	475	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatB
+gatB	L2	indirect_charging	NF004015.0	hmm	equivalog	628	488	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatB
+gatC	L2	indirect_charging	TIGR00135.1	hmm	equivalog	47.1	93	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatC
+gatC	L2	indirect_charging	NF000681.0	hmm	equivalog	64	78	Asp-tRNA(Asn) amidotransferase subunit GatC
+gatC	L2	indirect_charging	NF000684.0	hmm	equivalog	97	97	Asp-tRNA(Asn) amidotransferase subunit GatC
+fmt	L2	initiation	TIGR00460.1	hmm	equivalog	201.5	315	methionyl-tRNA formyltransferase
+ybaK	L2	trans_editing	TIGR00011.1	hmm	equivalog	153.25	152	Cys-tRNA(Pro) deacylase
+ybaK	L2	trans_editing	NF007951.0	hmm	equivalog	243	159	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+tadA	L3	anticodon_mod	NF008113.2	hmm	equivalog	150	165	tRNA adenosine(34) deaminase TadA
+tilS	L3	anticodon_mod	NF007942.0	hmm	equivalog	606	439	tRNA lysidine(34) synthetase TilS
+tilS	L3	anticodon_mod	TIGR02433.1	hmm	equivalog_domain	20.2	47	tRNA lysidine(34) synthetase TilS
+tilS	L3	anticodon_mod	TIGR02432.1	hmm	equivalog_domain	93.6	189	tRNA lysidine(34) synthetase TilS
+mnmA	L3	anticodon_mod	TIGR00420.1	hmm	equivalog	236.95	351	tRNA 2-thiouridine(34) synthase MnmA
+mnmA	L3	anticodon_mod	NF001138.1	hmm	equivalog	284	345	tRNA 2-thiouridine(34) synthase MnmA
+mnmA	L3	anticodon_mod	NF011259.0	hmm	equivalog	364	360	tRNA 2-thiouridine(34) synthase MnmA
+mnmA	L3	anticodon_mod	NF011258.0	hmm	equivalog	680	362	tRNA 2-thiouridine(34) synthase MnmA
+mnmE	L3	anticodon_mod	TIGR00450.1	hmm	equivalog	252.6	446	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis GTPase MnmE
+mnmE	L3	anticodon_mod	NF003661.0	hmm	equivalog	380	448	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis GTPase MnmE
+mnmG	L3	anticodon_mod	TIGR00136.1	hmm	equivalog	524.85	616	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG
+mnmC	L3	anticodon_mod	NF002480.1	hmm	equivalog	540	645	bifunctional tRNA (5-methylaminomethyl-2-thiouridine)(34)-methyltransferase MnmC2/FAD-dependent 5-carboxymethylaminomethyl-2-thiouridine(34) oxidoreductase MnmC1
+mnmC	L3	anticodon_mod	NF002481.1	hmm	equivalog	600	611	bifunctional tRNA (5-methylaminomethyl-2-thiouridine)(34)-methyltransferase MnmC2/FAD-dependent 5-carboxymethylaminomethyl-2-thiouridine(34) oxidoreductase MnmC1
+trmD	L3	anticodon_loop	TIGR00088.1	hmm	equivalog	195	233	tRNA (guanosine(37)-N1)-methyltransferase TrmD
+trmD	L3	anticodon_loop	NF000648.1	hmm	equivalog	220	221	tRNA (guanosine(37)-N1)-methyltransferase TrmD
+tsaB	L3	anticodon_loop	TIGR03725.1	hmm	equivalog	69.3	212	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex dimerization subunit type 1 TsaB
+tsaC	L3	anticodon_loop	NF007919.1	hmm	equivalog	175	176	L-threonylcarbamoyladenylate synthase type 1 TsaC
+tsaD	L3	anticodon_loop	TIGR03723.1	hmm	equivalog	296.1	314	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex transferase subunit TsaD
+tsaD	L3	anticodon_loop	TIGR00329.1	hmm	subfamily	207.8	305	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex transferase subunit TsaD
+tsaE	L3	anticodon_loop	TIGR00150.1	hmm	equivalog	60.1	135	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE
+tsaE	L3	anticodon_loop	NF007931.0	hmm	equivalog	246	153	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE
+miaA	L3	anticodon_loop	TIGR00174.1	hmm	equivalog	148.65	288	tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA
+miaB	L3	anticodon_loop	TIGR01574.1	hmm	equivalog	355.3	437	tRNA (N6-isopentenyl adenosine(37)-C2)-methylthiotransferase MiaB
+miaB	L3	anticodon_loop	NF010916.0	hmm	equivalog	606	418	tRNA (N6-isopentenyl adenosine(37)-C2)-methylthiotransferase MiaB
+tgt	L3	anticodon_mod	TIGR00430.1	hmm	equivalog	306.75	368	tRNA guanosine(34) transglycosylase Tgt
+queA	L3	anticodon_mod	TIGR00113.1	hmm	equivalog	267.45	345	tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA
+queA	L3	anticodon_mod	NF001140.0	hmm	equivalog	324	346	tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA
+queA	L3	anticodon_mod	NF002398.0	hmm	equivalog	588	366	tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA
+queC	L3	anticodon_mod	TIGR00364.1	hmm	equivalog	150.3	201	7-cyano-7-deazaguanine synthase QueC
+queC	L3	anticodon_mod	NF008317.0	hmm	equivalog	378	231	7-cyano-7-deazaguanine synthase QueC
+queD	L3	anticodon_mod	TIGR03367.1	hmm	equivalog	89.25	92	6-carboxytetrahydropterin synthase QueD
+queE	L3	anticodon_mod	TIGR04322.1	hmm	equivalog	200	215	7-carboxy-7-deazaguanine synthase QueE
+queE	L3	anticodon_mod	TIGR03365.1	hmm	equivalog	206.1	238	7-carboxy-7-deazaguanine synthase QueE
+queE	L3	anticodon_mod	TIGR04508.1	hmm	equivalog	240	208	7-carboxy-7-deazaguanine synthase
+queE	L3	anticodon_mod	TIGR03963.1	hmm	equivalog	260.1	219	putative 7-carboxy-7-deazaguanine synthase QueE
+queF	L3	anticodon_mod	TIGR03139.1	hmm	equivalog	86.9	115	preQ(1) synthase
+queF	L3	anticodon_mod	TIGR03138.1	hmm	equivalog	293.45	275	NADPH-dependent 7-cyano-7-deazaguanine reductase QueF
+queG	L3	anticodon_mod	TIGR00276.1	hmm	equivalog	200	337	tRNA epoxyqueuosine(34) reductase QueG
+cmoA	L3	anticodon_mod	TIGR00740.1	hmm	equivalog	193.3	239	carboxy-S-adenosyl-L-methionine synthase CmoA
+cmoA	L3	anticodon_mod	NF011995.0	hmm	equivalog	285	247	carboxy-S-adenosyl-L-methionine synthase CmoA
+cmoB	L3	anticodon_mod	NF011650.0	hmm	equivalog	209	324	tRNA 5-methoxyuridine(34)/uridine 5-oxyacetic acid(34) synthase CmoB
+cmoB	L3	anticodon_mod	TIGR00452.1	hmm	equivalog	275	316	tRNA 5-methoxyuridine(34)/uridine 5-oxyacetic acid(34) synthase CmoB
+trmL	L3	anticodon_loop	TIGR00185.1	hmm	equivalog	190.6	154	tRNA (uridine(34)/cytosine(34)/5-carboxymethylaminomethyluridine(34)-2'-O)-methyltransferase TrmL
+trmL	L3	anticodon_loop	NF007683.0	hmm	equivalog	282	157	tRNA (uridine(34)/cytosine(34)/5-carboxymethylaminomethyluridine(34)-2'-O)-methyltransferase TrmL
+truA	L3	anticodon_loop	TIGR00071.1	hmm	equivalog	142.85	228	tRNA pseudouridine(38-40) synthase TruA
+truA	L3	anticodon_loop	NF000622.1	hmm	equivalog	308	265	tRNA pseudouridine(38-40) synthase TruA
+truB	L3	body_mod	TIGR00431.1	hmm	equivalog	151.45	210	tRNA pseudouridine(55) synthase TruB
+trmFO	L3	body_mod	NF003739.0	hmm	equivalog	262	441	methylenetetrahydrofolate--tRNA-(uracil(54)-C(5))-methyltransferase (FADH(2)-oxidizing) TrmFO
+trmFO	L3	body_mod	TIGR00137.1	hmm	equivalog	428.65	433	FADH(2)-oxidizing methylenetetrahydrofolate--tRNA-(uracil(54)-C(5))-methyltransferase TrmFO
+thiI	L3	body_mod	TIGR00342.1	hmm	equivalog_domain	264.5	373	tRNA uracil 4-sulfurtransferase ThiI
+rnpA	L4	processing	TIGR00188.1	hmm	equivalog	38.35	111	ribonuclease P protein component
+rnpB	L4	processing	RF00010	cm	rfam			rnpB ncRNA
+rnpB	L4	processing	RF00011	cm	rfam			rnpB ncRNA
+rnz	L4	processing	TIGR02651.1	hmm	equivalog	292.95	302	ribonuclease Z
+rnz	L4	processing	NF000800.0	hmm	equivalog	398	305	ribonuclease Z
+rnz	L4	processing	TIGR02650.1	hmm	equivalog	507.05	277	ribonuclease Z
+rnd	L4	processing	TIGR01388.1	hmm	equivalog	298.95	363	ribonuclease D
+rnd	L4	processing	NF008089.0	hmm	equivalog	516	375	ribonuclease D
+cca	L4	processing	TIGR03671.1	hmm	equivalog	281.3	410	CCA tRNA nucleotidyltransferase
+pth	L4	recycling	TIGR00447.2	hmm	equivalog	100	172	aminoacyl-tRNA hydrolase
+ssrA	L4	rescue	RF00023	cm	rfam			ssrA ncRNA
+smpB	L4	rescue	TIGR00086.1	hmm	equivalog	119.1	144	SsrA-binding protein
+smpB	L4	rescue	NF003843.0	hmm	equivalog	130	156	SsrA-binding protein SmpB
+arfA	L4	rescue	PF03889.20	hmm	PfamEq	25.5	44	alternative ribosome rescue factor ArfA
+arfB	L4	rescue	NF006718.0	hmm	equivalog	100	140	alternative ribosome rescue aminoacyl-tRNA hydrolase ArfB
+rpsA	CORE	core_marker	NF005208.0	hmm	equivalog	368	391	30S ribosomal protein S1
+rpsA	CORE	core_marker	TIGR00717.1	hmm	equivalog	577	516	30S ribosomal protein S1
+rpsA	CORE	core_marker	NF005911.0	hmm	equivalog	691	486	30S ribosomal protein S1
+rpsA	CORE	core_marker	NF004953.0	hmm	equivalog	720	580	30S ribosomal protein S1
+rpsB	CORE	core_marker	TIGR01011.1	hmm	equivalog	76.3	225	30S ribosomal protein S2
+rpsB	CORE	core_marker	TIGR01012.1	hmm	equivalog	211.5	196	30S ribosomal protein S2
+rpsC	CORE	core_marker	TIGR01009.1	hmm	equivalog	114.5	212	30S ribosomal protein S3
+rpsC	CORE	core_marker	TIGR01008.1	hmm	equivalog	150.25	195	30S ribosomal protein S3
+rpsD	CORE	core_marker	TIGR01018.1	hmm	equivalog	82.25	162	30S ribosomal protein S4
+rpsD	CORE	core_marker	NF003717.0	hmm	equivalog	116	202	30S ribosomal protein S4
+rpsD	CORE	core_marker	TIGR01017.1	hmm	equivalog	177.2	200	30S ribosomal protein S4
+rpsE	CORE	core_marker	TIGR01021.1	hmm	equivalog	164.05	156	30S ribosomal protein S5
+rpsE	CORE	core_marker	TIGR01020.1	hmm	equivalog	181.65	212	30S ribosomal protein S5
+rpsF	CORE	core_marker	TIGR00166.1	hmm	equivalog	42.9	95	30S ribosomal protein S6
+rpsG	CORE	core_marker	TIGR01029.1	hmm	equivalog	135.85	154	30S ribosomal protein S7
+rpsG	CORE	core_marker	TIGR01028.1	hmm	equivalog	200	186	30S ribosomal protein S7
+rpsH	CORE	core_marker	NF001109.0	hmm	equivalog	119	131	30S ribosomal protein S8
+rpsI	CORE	core_marker	NF001099.0	hmm	equivalog	112	130	30S ribosomal protein S9
+rpsJ	CORE	core_marker	TIGR01049.1	hmm	equivalog	72.75	99	30S ribosomal protein S10
+rpsJ	CORE	core_marker	NF001861.0	hmm	equivalog	85	102	30S ribosomal protein S10
+rpsJ	CORE	core_marker	TIGR01046.1	hmm	equivalog	96.25	99	30S ribosomal protein S10
+rpsK	CORE	core_marker	NF003698.1	hmm	equivalog	111	120	30S ribosomal protein S11
+rpsK	CORE	core_marker	TIGR03632.1	hmm	equivalog	154.5	117	30S ribosomal protein S11
+rpsL	CORE	core_marker	TIGR00981.1	hmm	equivalog	112.95	124	30S ribosomal protein S12
+rpsM	CORE	core_marker	TIGR03631.1	hmm	equivalog	130.45	113	30S ribosomal protein S13
+rpsN	CORE	core_marker	NF006477.0	hmm	equivalog	77	101	30S ribosomal protein S14
+rpsO	CORE	core_marker	TIGR00952.1	hmm	equivalog	63.65	86	30S ribosomal protein S15
+rpsP	CORE	core_marker	TIGR00002.1	hmm	equivalog	45.3	78	30S ribosomal protein S16
+rpsP	CORE	core_marker	NF011093.0	hmm	equivalog	165	156	30S ribosomal protein S16
+rpsQ	CORE	core_marker	NF004123.1	hmm	equivalog	74	72	30S ribosomal protein S17
+rpsQ	CORE	core_marker	TIGR03635.1	hmm	equivalog	88.7	72	30S ribosomal protein S17
+rpsR	CORE	core_marker	TIGR00165.1	hmm	equivalog	38.75	70	30S ribosomal protein S18
+rpsS	CORE	core_marker	TIGR01050.1	hmm	equivalog	89.35	92	30S ribosomal protein S19
+rpsS	CORE	core_marker	TIGR01025.1	hmm	equivalog	139	135	30S ribosomal protein S19
+rpsT	CORE	core_marker	TIGR00029.2	hmm	equivalog	33	84	30S ribosomal protein S20
+rpsU	CORE	core_marker	TIGR00030.1	hmm	equivalog	28.95	58	30S ribosomal protein S21
+rplA	CORE	core_marker	TIGR01169.1	hmm	equivalog	216.3	227	50S ribosomal protein L1
+rplB	CORE	core_marker	TIGR01171.1	hmm	equivalog	174.5	275	50S ribosomal protein L2
+rplC	CORE	core_marker	TIGR03625.1	hmm	equivalog	142.9	202	50S ribosomal protein L3
+rplD	CORE	core_marker	TIGR03953.1	hmm	equivalog	130.1	188	50S ribosomal protein L4
+rplE	CORE	core_marker	NF000585.0	hmm	equivalog	186	181	50S ribosomal protein L5
+rplF	CORE	core_marker	TIGR03654.1	hmm	equivalog	168.55	175	50S ribosomal protein L6
+rplI	CORE	core_marker	TIGR00158.1	hmm	equivalog	58.6	148	50S ribosomal protein L9
+rplJ	CORE	core_marker	NF000955.1	hmm	equivalog	85	168	50S ribosomal protein L10
+rplJ	CORE	core_marker	TIGR00279.1	hmm	equivalog	223.55	172	50S ribosomal protein L16
+rplK	CORE	core_marker	TIGR01632.1	hmm	equivalog	141.85	140	50S ribosomal protein L11
+rplL	CORE	core_marker	TIGR00855.1	hmm	equivalog	84.4	125	50S ribosomal protein L7/L12
+rplM	CORE	core_marker	TIGR01066.1	hmm	equivalog	93.05	141	50S ribosomal protein L13
+rplM	CORE	core_marker	TIGR01077.1	hmm	equivalog	98.9	141	50S ribosomal protein L13
+rplN	CORE	core_marker	TIGR01067.1	hmm	equivalog	111.1	122	50S ribosomal protein L14
+rplO	CORE	core_marker	TIGR01071.1	hmm	equivalog	77.95	144	50S ribosomal protein L15
+rplP	CORE	core_marker	TIGR01164.1	hmm	equivalog	76.85	126	50S ribosomal protein L16
+rplQ	CORE	core_marker	TIGR00059.1	hmm	equivalog	70.05	112	50S ribosomal protein L17
+rplR	CORE	core_marker	TIGR00060.1	hmm	equivalog	87.85	114	50S ribosomal protein L18
+rplS	CORE	core_marker	TIGR01024.1	hmm	equivalog	90.7	114	50S ribosomal protein L19
+rplT	CORE	core_marker	TIGR01032.1	hmm	equivalog	65.65	114	50S ribosomal protein L20
+rplU	CORE	core_marker	TIGR00061.1	hmm	equivalog	43.7	101	50S ribosomal protein L21
+rplV	CORE	core_marker	TIGR01044.1	hmm	equivalog	73.65	103	50S ribosomal protein L22
+rplV	CORE	core_marker	TIGR01038.1	hmm	equivalog	79.85	148	50S ribosomal protein L22
+rplW	CORE	core_marker	NF004363.0	hmm	equivalog	81	96	50S ribosomal protein L23
+rplW	CORE	core_marker	NF004359.0	hmm	equivalog	94	99	50S ribosomal protein L23
+rplW	CORE	core_marker	NF004364.0	hmm	equivalog	117	101	50S ribosomal protein L23
+rplW	CORE	core_marker	NF004358.0	hmm	equivalog	134	100	50S ribosomal protein L23
+rplX	CORE	core_marker	TIGR01080.1	hmm	equivalog	47.65	116	50S ribosomal protein L24
+rplX	CORE	core_marker	TIGR01079.1	hmm	equivalog	53.7	104	50S ribosomal protein L24
+rplY	CORE	core_marker	NF004612.1	hmm	equivalog	67	93	50S ribosomal protein L25
+tuf	CORE	core_marker	TIGR00485.1	hmm	equivalog	522.4	394	elongation factor Tu
+tuf	CORE	core_marker	TIGR00483.1	hmm	equivalog	540.1	427	translation elongation factor EF-1 subunit alpha
+fusA	CORE	core_marker	NF009891.0	hmm	equivalog	597	681	elongation factor G
+fusA	CORE	core_marker	TIGR00484.1	hmm	equivalog	659.4	691	elongation factor G
+fusA	CORE	core_marker	NF009381.0	hmm	subfamily	583	692	elongation factor G
+rpoB	CORE	core_marker	TIGR02013.1	hmm	equivalog	801.15	1238	DNA-directed RNA polymerase subunit beta
+rpoB	CORE	core_marker	TIGR03670.1	hmm	equivalog	811	599	DNA-directed RNA polymerase subunit B
+rpoB	CORE	core_marker	NF001616.1	hmm	equivalog	896	1096	DNA-directed RNA polymerase subunit beta
+rpoC	CORE	core_marker	TIGR02386.1	hmm	equivalog	963.5	1147	DNA-directed RNA polymerase subunit beta'

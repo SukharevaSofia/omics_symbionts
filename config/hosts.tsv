@@ -1,0 +1,27 @@
+symbiont_accession	symbiont_name	host_name	host_accession	donor_type	note
+GCA_000220965.1	Ca. Tremblaya princeps PCVAL	Ca. Moranella endobia PCVAL	GCF_000364725.1	cosymbiont	inner symbiont of the same bacteriocyte, same PCVAL isolate; the published positive control
+GCA_000220965.1	Ca. Tremblaya princeps PCVAL	Planococcus citri (citrus mealybug)	GCF_950023065.1	eukaryote_host	RefSeq-annotated, 16,596 proteins
+GCF_964031255.1	Ca. Tremblayella endosymbiont of Pseudococcus viburni	Ca. Moranella endobia PCVAL	GCF_000364725.1	cosymbiont	stand-in: no co-symbiont assembly from this host exists; a related-system test, not the matched partner
+GCF_964031255.1	Ca. Tremblayella endosymbiont of Pseudococcus viburni	Planococcus citri (citrus mealybug)	GCF_950023065.1	eukaryote_host	stand-in mealybug: Pseudococcus viburni GCA_033439095.1 is unannotated
+GCA_900010175.1	Ca. Tremblayella princeps TPPLON1	Ca. Moranella endobia PCVAL	GCF_000364725.1	cosymbiont	stand-in, as above
+GCA_900010175.1	Ca. Tremblayella princeps TPPLON1	Planococcus citri (citrus mealybug)	GCF_950023065.1	eukaryote_host	stand-in, as above
+GCA_000699475.1	Ca. Hodgkinia cicadicola	Ca. Karelsulcia muelleri	GCF_001447915.1	cosymbiont	the other cicada symbiont; co-resident, not same-cell
+#
+# Donors checked against NCBI on 23 Dec 2026. What is deliberately absent:
+#
+# Hodgkinia's own host. Its biosample names Tettigades ulnaria, and no cicada
+# genome is annotated -- Cicada orni, Lyristes plebejus and four Magicicada
+# assemblies all carry no protein set. Van Leuven et al. worked from a cicada
+# transcriptome, which this pipeline has no path to. The eukaryote side of the
+# Hodgkinia question is therefore out of reach here, and is left out rather than
+# answered with the wrong insect.
+#
+# The phytoplasmas. Their hosts are plants and their vectors are leafhoppers, and
+# they live extracellularly in phloem. "The host supplies a tRNA-modifying enzyme
+# to the cytoplasm of a bacterium outside its cells" is not a hypothesis this
+# design can test, so no donor is mapped and no search is run.
+#
+# The environmental MAGs (Methylopumilus, Acidiferrales, Terriglobales,
+# Nanopelagicus). Lake and soil bacteria with no host at all. For these the open
+# question is not who supplies them but whether the gap is real; tier G answers
+# that one.

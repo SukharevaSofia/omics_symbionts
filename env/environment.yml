@@ -1,0 +1,31 @@
+# Exactly what the pipeline invokes, nothing more. Checked against the imports and
+# subprocess calls in scripts/ -- the only non-stdlib Python dependency is
+# matplotlib (figures); everything else is a command-line tool.
+#
+# Trimmed deliberately: pandas, scipy, statsmodels, seaborn, biopython, seqkit,
+# pyhmmer and pyrodigal were all unused. On a cluster each unused package is solve
+# time, disk, and one more way for the environment build to fail.
+name: tgap
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  # tRNA detection
+  - trnascan-se>=2.0.12
+  - aragorn
+  - infernal          # cmsearch/cmpress -- rnpB and ssrA are ncRNAs, not proteins
+  # gene detection
+  - hmmer
+  - blast             # tblastn + makeblastdb for the rescue step
+  - prodigal          # uniform re-annotation
+  # read validation (step 11)
+  - bwa
+  - minimap2
+  - samtools
+  # data retrieval
+  - curl
+  - ncbi-datasets-cli
+  - unzip
+  # figures
+  - matplotlib-base

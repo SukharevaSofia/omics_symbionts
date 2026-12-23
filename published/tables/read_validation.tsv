@@ -1,0 +1,2 @@
+accession	organism	runs	platforms	mean_depth	frac_uncovered	n_spike_windows	n_trna_reads	n_anticodon_not_in_assembly	support_baseline_reads	min_support_required	n_trna_novel	n_on_divergent_reads	median_read_identity	novel_anticodons	divergent_anticodons	codons_rescued	enzyme_layers_tested	verdict
+GCA_000699475.1	Candidatus Hodgkinia cicadicola	SRR1339466	illumina	315.1	0.0	0	668	0	35	7	0	0	1.0				0	not_refuted

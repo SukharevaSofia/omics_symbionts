@@ -1,0 +1,387 @@
+accession	transl_table	prodigal_mode	genome_bp	n_cds	coding_density	tier	organism	table_source
+GCA_000009845.1	11	single	853092	956	0.794	B	Onion yellows phytoplasma OY-M	gbff
+GCA_000147015.1	4	single	208564	219	0.9208	A	Candidatus Zinderia insecticola CARI	gbff
+GCA_000220965.1	11	single	138931	196	0.8072	A	Candidatus Tremblaya princeps PCVAL	gbff
+GCA_000238995.1	4	single	919992	1182	0.9275	B	Mycoplasma haemocanis str. Illinois	gbff
+GCA_000281235.1	4	single	756845	1006	0.8755	B	Candidatus Mycoplasma haematolamae str. Purdue	gbff
+GCA_000412755.1	11	single	171500	190	0.9137	A	Candidatus Tremblaya phenacola PAVE	gbff
+GCA_000442605.1	4	single	112091	139	0.9136	A	Candidatus Nasuia deltocephalinicola str. NAS-ALF	gbff
+GCA_000699475.1	4	single	150297	188	0.9188	A	Candidatus Hodgkinia cicadicola	gbff
+GCA_000953435.1	11	single	357498	324	0.9348	B	Johnevansia muelleri (SeqCode)	gbff
+GCA_001029635.1	11	single	984447	1028	0.8772	B	Candidatus Wolfebacteria bacterium GW2011_GWB1_47_1	gbff
+GCA_001029775.1	11	single	752630	740	0.8381	B	Candidatus Campbellbacteria bacterium GW2011_OD1_34_28	gbff
+GCA_001307505.2	11	single	639808	547	0.7197	B	Candidatus Phytoplasma australasiaticum subsp. taiwanense	gbff
+GCA_001729625.1	11	single	593366	611	0.8719	B	bacterium AB1	gbff
+GCA_002135175.2	4	single	424539	365	0.9008	B	Candidatus Spiroplasma holothuricola	inferred
+GCA_002215425.1	4	single	629409	583	0.9304	B	Candidatus Malacoplasma girerdii	gbff
+GCA_002290365.1	4	single	144602	165	0.9136	A	Candidatus Nasuia deltocephalincola	gbff
+GCA_002848005.2	11	single	2319563	2278	0.8928	C	Varibaculum cambriense	gbff
+GCA_004010835.2	11	single	2030442	2000	0.8801	C	Oenococcus sp. UCMA 16435	gbff
+GCA_013372025.1	11	single	829546	858	0.8029	B	Rapeseed phyllody phytoplasma	gbff
+GCA_015256915.3	11	single	637739	609	0.8881	B	Saccharimonas sp. (SeqCode)	gbff
+GCA_015257785.3	11	single	691584	687	0.8991	B	Candidatus Nanogingivalaceae bacterium	gbff
+GCA_015697925.1	11	single	163218	269	0.7034	A	Candidatus Pinguicoccus supinus	gbff
+GCA_016699465.1	11	single	811376	863	0.8695	B	Candidatus Campbelliibacteriota bacterium	gbff
+GCA_016699915.1	11	single	912463	858	0.8926	B	Neisseriales bacterium	gbff
+GCA_018866225.1	11	single	708351	1327	0.7987	B	Candidatus Minimicrobia naudis	gbff
+GCA_023066315.1	11	single	111974	137	0.8441	A	Providencia stuartii	gbff
+GCA_023934045.1	11	single	654223	507	0.7633	B	Candidatus Phytoplasma vitis	gbff
+GCA_027925225.1	4	single	662108	596	0.9199	B	Candidatus Hepatoplasma vulgare	gbff
+GCA_027943885.1	4	single	615622	549	0.92	B	Candidatus Tyloplasma litorale	gbff
+GCA_029457555.1	11	single	670073	596	0.7272	B	Candidatus Phytoplasma citri	gbff
+GCA_029746895.1	11	single	709895	733	0.7824	B	Candidatus Phytoplasma pruni	gbff
+GCA_030127385.1	11	single	498922	423	0.821	B	Candidatus Phytoplasma cynodontis	gbff
+GCA_030246985.1	11	single	2704353	2639	0.94	C	Candidatus Nitricoxidivorans perseverans	gbff
+GCA_030583865.1	11	single	2751635	2559	0.8813	C	Thermodesulfobacteriota bacterium	gbff
+GCA_030867835.1	4	single	158228	160	0.9164	A	Candidatus Organicella extenuata	gbff
+GCA_036897085.1	11	meta	84005	87	0.8662	A	Glutamicibacter nicotianae	inferred
+GCA_037094695.1	11	single	161204	165	0.8792	A	Candidatus Shikimatogenerans sp. Tmey	gbff
+GCA_040364765.1	11	single	173251	172	0.9105	A	Flavobacteriales endosymbiont of Rhyzopertha dominica	gbff
+GCA_040954445.1	11	single	2503222	3679	0.7878	C	Burkholderia sp.	gbff
+GCA_045401115.1	11	single	721362	749	0.8929	B	Candidatus Phycocordibacter aenigmaticus	gbff
+GCA_045401155.1	11	single	578798	641	0.9208	B	Candidatus Minusculum obligatum	gbff
+GCA_049177145.1	4	single	678574	625	0.9477	B	Mycoplasmoidaceae bacterium	gbff
+GCA_051397825.1	11	single	664119	656	0.8046	B	Lettuce witches'-broom phytoplasma	gbff
+GCA_052399835.1	11	single	238558	215	0.8751	A	Enterobacteriaceae bacterium	gbff
+GCA_059739765.1	11	single	2533314	2849	0.855	C	Verrucomicrobiota bacterium	gbff
+GCA_061245225.1	11	single	1855261	1826	0.9366	C	Elusimicrobiales bacterium	gbff
+GCA_061245315.1	11	single	686012	696	0.9095	B	Minisyncoccales bacterium	gbff
+GCA_061245475.1	11	single	1844731	1839	0.9323	C	Bipolaricaulia bacterium	gbff
+GCA_062122892.1	11	single	2615973	2470	0.8646	C	Acinetobacter johnsonii	gbff
+GCA_900010175.1	11	single	144042	180	0.7877	A	Candidatus Tremblayella princeps	gbff
+GCA_900091925.1	11	meta	72778	91	0.9384	A	Pseudomonas aeruginosa	gbff
+GCA_900155405.1	11	single	1360589	1294	0.906	C	Negativicoccus massiliensis	inferred
+GCA_907166785.1	4	single	297486	318	0.8507	A	Salmonella enterica subsp. enterica serovar 4,5,12:i:-	inferred
+GCA_942492785.1	11	single	2938053	2935	0.8776	C	Candidatus Electronema aureum	gbff
+GCA_963663305.1	4	single	1931645	1527	0.8851	C	Candidatus Altimarinota bacterium	inferred
+GCA_963666205.1	4	single	2948783	2569	0.8782	C	Synergistales bacterium	inferred
+GCA_963695385.1	11	single	2668373	2528	0.8989	C	uncultured Coriobacteriia bacterium	inferred
+GCA_963703185.1	4	single	2668820	2324	0.9021	C	uncultured Parachlamydiaceae bacterium	inferred
+GCA_963931015.1	11	single	2672647	2558	0.906	C	Mordavella massiliensis	inferred
+GCA_963931585.1	4	single	1591224	1277	0.8159	C	Corallococcus sp. CAG:1435	inferred
+GCA_964239105.1	4	single	398873	414	0.8545	B	Serratia nevei	inferred
+GCA_964262265.1	4	single	313496	328	0.8554	B	Citrobacter freundii	inferred
+GCA_964262345.1	4	single	223156	225	0.8502	A	Serratia marcescens	inferred
+GCA_964262435.1	11	meta	64593	79	0.8364	A	Enterobacter cloacae	inferred
+GCA_964262495.1	11	meta	92055	109	0.8617	A	Morganella morganii	inferred
+GCA_964262685.1	4	single	290376	319	0.846	A	Klebsiella oxytoca	inferred
+GCA_964262805.1	4	single	248900	243	0.8702	A	Acinetobacter baumannii	inferred
+GCA_964264565.1	11	meta	43396	68	0.8976	A	Phocaeicola dorei	gbff
+GCA_964264605.1	11	meta	56726	77	0.94	A	Bacteroides thetaiotaomicron	gbff
+GCA_965225705.1	4	single	1696418	1398	0.8625	C	Maricaulaceae bacterium	inferred
+GCA_965240405.1	4	single	899341	853	0.8765	B	Amoebophilaceae bacterium	inferred
+GCA_965277835.1	4	single	2182105	1880	0.9369	C	Candidatus Arcticimaribacter sp.	inferred
+GCA_977879355.1	11	single	974388	1049	0.8919	B	Binatia bacterium	inferred
+GCA_988139705.1	4	single	939609	984	0.9103	B	Candidatus Tayloriibacteriota bacterium	inferred
+GCA_988141885.1	11	single	2507071	2405	0.8937	C	Candidatus Dormiibacterota bacterium	inferred
+GCA_988176995.1	11	single	2046720	1767	0.884	C	Candidatus Acidiferrales bacterium	inferred
+GCA_988178195.1	11	single	2361376	2132	0.894	C	Terriglobales bacterium	inferred
+GCA_988217875.1	4	single	946858	891	0.913	B	Candidatus Microgenomatia bacterium	inferred
+GCA_988218365.1	11	single	755120	811	0.9449	B	Candidatus Methylopumilus sp.	inferred
+GCA_988218615.1	4	single	995044	1026	0.9477	B	Candidatus Nanopelagicus sp.	inferred
+GCA_988297385.1	4	single	2800716	2330	0.8574	C	Sutterella sp.	inferred
+GCA_988298975.1	11	single	2205481	2174	0.8666	C	Acutalibacteraceae bacterium	inferred
+GCA_988303255.1	11	single	2904133	2646	0.9005	C	uncultured Lachnospiraceae bacterium	inferred
+GCA_988307555.1	11	single	2934733	2861	0.8671	C	Clostridia bacterium UC5.1-1D10	inferred
+GCF_000005845.2	11	single	4641652	4319	0.8771	D	Escherichia coli K-12 MG1655	gbff
+GCF_000006765.1	11	single	6264404	5681	0.8977	D	Pseudomonas aeruginosa PAO1	gbff
+GCF_000006865.1	11	single	2365589	2383	0.8638	D	Lactococcus lactis subsp. lactis Il1403	gbff
+GCF_000007265.1	11	single	2160267	2106	0.8779	D	Streptococcus agalactiae 2603V/R	gbff
+GCF_000007365.1	11	single	641454	600	0.8803	B	Buchnera aphidicola str. Sg (Schizaphis graminum)	gbff
+GCF_000008205.1	4	single	897405	695	0.8963	B	Mesomycoplasma hyopneumoniae J	gbff
+GCF_000008625.1	11	single	1590791	1776	0.953	C	Aquifex aeolicus VF5	gbff
+GCF_000008865.2	11	single	5594605	5388	0.8762	D	Escherichia coli O157:H7 Sakai	gbff
+GCF_000009045.1	11	single	4215606	4226	0.8803	D	Bacillus subtilis 168	gbff
+GCF_000011065.1	11	single	6293399	4944	0.8988	D	Bacteroides thetaiotaomicron VPI-5482	gbff
+GCF_000011745.1	11	single	791654	621	0.7673	B	Candidatus Blochmanniella pennsylvanica str. BPEN	gbff
+GCF_000011765.1	11	single	1838554	1784	0.8577	D	Streptococcus pyogenes MGAS5005	gbff
+GCF_000012145.1	11	single	1587240	1650	0.8496	C	Rickettsia felis Marseille-URRWFXCal2	gbff
+GCF_000012225.1	11	single	723970	690	0.7267	B	Aster yellows witches'-broom phytoplasma AYWB	gbff
+GCF_000012345.1	11	single	1308759	1352	0.9638	D	Candidatus Pelagibacter ubique HTCC1062	gbff
+GCF_000012765.1	4	single	1010023	841	0.8998	C	Mycoplasma capricolum subsp. capricolum ATCC 27343	gbff
+GCF_000013165.1	11	single	859006	789	0.859	B	Ehrlichia sennetsu str. Miyayama	gbff
+GCF_000013185.1	11	single	686194	607	0.8675	B	Baumannia cicadellinicola str. Hc (Homalodisca coagulata)	gbff
+GCF_000013425.1	11	single	2821361	2631	0.8383	D	Staphylococcus aureus NCTC 8325	gbff
+GCF_000015345.1	11	single	1389350	1285	0.9146	C	Dichelobacter nodosus VCS1703A	gbff
+GCF_000015585.1	11	single	2678452	2462	0.9228	C	Halorhodospira halophila SL1	gbff
+GCF_000016965.1	11	single	6000632	5252	0.8034	D	Clostridium beijerinckii NCIMB 8052	gbff
+GCF_000018205.1	11	single	1231060	1313	0.7852	C	Rickettsia akari str. Hartford	gbff
+GCF_000019345.1	4	single	751679	608	0.917	B	Ureaplasma parvum serovar 3 str. ATCC 27815	gbff
+GCF_000020225.1	11	single	2664102	2190	0.8829	D	Akkermansia muciniphila ATCC BAA-835	gbff
+GCF_000020305.1	11	single	1202435	1023	0.8696	C	Anaplasma marginale str. Florida	gbff
+GCF_000022525.1	11	single	879977	812	0.858	B	Neorickettsia risticii str. Illinois	gbff
+GCF_000024505.1	11	single	1206806	1025	0.8702	C	Anaplasma centrale str. Israel	gbff
+GCF_000025845.1	4	single	934379	757	0.9161	B	Mycoplasma crocodyli MP145	gbff
+GCF_000091665.1	11	single	1739927	1877	0.8804	F	Methanocaldococcus jannaschii DSM 2661	gbff
+GCF_000093065.1	11	single	582127	493	0.8011	B	Candidatus Riesia pediculicola USDA	gbff
+GCF_000179035.2	4	single	742431	866	0.8884	B	Mycoplasma suis str. Illinois	gbff
+GCF_000195555.1	11	single	1945310	1839	0.9121	C	Francisella hispaniensis	gbff
+GCF_000195955.2	11	single	4411532	4085	0.9065	D	Mycobacterium tuberculosis H37Rv	gbff
+GCF_000196075.1	11	single	925938	941	0.8815	B	Tropheryma whipplei TW08/27	gbff
+GCF_000212375.1	11	single	2186370	1731	0.8756	C	Porphyromonas asaccharolytica DSM 20707	gbff
+GCF_000237205.1	11	single	2628375	2356	0.9083	C	Simkania negevensis Z	gbff
+GCF_000239475.1	11	single	993811	928	0.9146	B	Borreliella garinii BgVir	gbff
+GCF_000247565.1	11	single	719535	649	0.8622	B	Wigglesworthia glossinidia endosymbiont of Glossina morsitans morsitans (Yale colony)	gbff
+GCF_000277795.1	4	single	650228	718	0.8965	B	Mycoplasma wenyonii str. Massachusetts	gbff
+GCF_000283595.1	11	single	1283087	1453	0.8117	C	Rickettsia japonica YH	gbff
+GCF_000287275.1	11	single	166163	191	0.949	A	Candidatus Carsonella ruddii HC isolate Thao2000	gbff
+GCF_000305935.1	11	single	2939057	2870	0.8457	C	Thermacetogenium phaeum DSM 12270	gbff
+GCF_000328725.1	4	single	998123	777	0.8828	B	Mycoplasmopsis cynos C142	gbff
+GCF_000331065.1	11	single	791219	624	0.769	B	Candidatus Blochmanniella chromaiodes str. 640	gbff
+GCF_000331975.1	11	single	263431	253	0.8815	A	Candidatus Uzinura diaspidicola str. ASNER	gbff
+GCF_000340795.1	11	single	833125	742	0.8971	B	Candidatus Kinetoplastidibacterium desouzai TCC079E	gbff
+GCF_000340825.1	11	single	821930	731	0.8987	B	Candidatus Kinetoplastidibacterium crithidiae TCC036E	gbff
+GCF_000364725.1	11	single	538203	446	0.7884	B	Candidatus Moranella endobia PCVAL	gbff
+GCF_000397185.1	11	single	959779	943	0.7584	B	Strawberry lethal yellows phytoplasma (CPA) str. NZSb11	gbff
+GCF_000400955.1	4	single	1107344	1015	0.9091	C	Spiroplasma syrphidicola EA-1	gbff
+GCF_000439455.1	4	single	945296	858	0.9283	B	Spiroplasma diminutum CUAS-1	gbff
+GCF_000441555.1	11	single	464857	361	0.8755	B	Candidatus Profftella armatura	gbff
+GCF_000477415.1	4	single	564395	545	0.8841	B	Mycoplasma parvum str. Indiana	gbff
+GCF_000479335.1	11	single	1992567	1862	0.8848	C	Streptococcus ilei	gbff
+GCF_000508245.1	4	single	702511	802	0.8383	B	Mycoplasma ovis str. Michigan	gbff
+GCF_000521725.1	11	single	2340975	2087	0.8975	C	Bibersteinia trehalosi USDA-ARS-USMARC-188	gbff
+GCF_000524555.1	4	single	760240	593	0.9256	B	Mesomycoplasma bovoculi M165/69	gbff
+GCF_000632845.1	11	single	1148904	916	0.7666	C	Ehrlichia japonica	gbff
+GCF_000632985.1	11	single	884232	847	0.8803	B	Neorickettsia helminthoeca str. Oregon	gbff
+GCF_000635915.2	11	single	2971535	2798	0.8967	C	Brevundimonas naejangsanensis	gbff
+GCF_000709555.1	11	single	309299	299	0.8659	B	Candidatus Walczuchella monophlebidarum	gbff
+GCF_000741005.1	11	single	987652	913	0.9276	B	Borreliella afzelii Tom3107	gbff
+GCF_000767725.1	4	single	715165	579	0.9083	B	Metamycoplasma hominis ATCC 27545	gbff
+GCF_000815065.1	4	single	778866	596	0.9043	B	Mesomycoplasma flocculare ATCC 27399	gbff
+GCF_000875755.1	4	single	895051	761	0.9094	B	Mycoplasma yeatsii GM274B	gbff
+GCF_000969765.1	4	single	846495	740	0.8959	B	Mycoplasmopsis synoviae ATCC 25204	gbff
+GCF_000974685.2	11	single	2717229	2666	0.9241	C	Ferriphaselus amnicola	gbff
+GCF_000981525.1	11	single	2503066	2472	0.8748	C	Pseudolactococcus piscium MKFS47	gbff
+GCF_001020955.1	11	single	2969361	2748	0.8896	C	Thioalkalivibrio versutus	gbff
+GCF_001042675.1	11	single	1890857	1528	0.8736	C	Parascardovia denticolens DSM 10105 = JCM 12538	gbff
+GCF_001190745.1	11	single	2281652	2135	0.8343	C	Campylobacter gracilis	gbff
+GCF_001242845.1	11	single	532684	380	0.6991	B	Candidatus Westeberhardia cardiocondylae	gbff
+GCF_001293125.1	11	single	1860551	1588	0.8931	C	Lawsonella clevelandensis	gbff
+GCF_001447915.1	11	single	190657	188	0.944	A	Candidatus Karelsulcia muelleri	gbff
+GCF_001534665.1	11	single	836724	633	0.7507	B	Candidatus Arsenophonus lipoptenae	gbff
+GCF_001547975.1	4	single	678592	594	0.903	B	Mycoplasmopsis arginini	gbff
+GCF_001761545.1	11	single	1683184	1554	0.8724	C	Weissella soli	gbff
+GCF_002290085.1	4	single	854780	731	0.9115	B	Mesoplasma chauliocola	gbff
+GCF_002441935.1	4	single	837471	696	0.8982	B	Mesoplasma lactucae ATCC 49193	gbff
+GCF_002749675.1	4	single	847967	725	0.926	B	Mesoplasma entomophilum	gbff
+GCF_002776555.1	11	single	529746	480	0.8559	B	Candidatus Legionella polyplacis	gbff
+GCF_002795865.1	11	single	2942673	2880	0.9234	C	Qipengyuania seohaensis	gbff
+GCF_002804105.1	4	single	845295	903	0.8504	B	Mesoplasma melaleucae	gbff
+GCF_002865545.1	4	single	891575	817	0.9295	B	Spiroplasma monobiae MQ-1	gbff
+GCF_003054495.1	11	single	2743125	2770	0.9179	C	Carboxydocella thermautotrophica	gbff
+GCF_003268615.1	11	single	620771	568	0.9259	B	Blattabacterium clevelandi	gbff
+GCF_003269445.1	4	single	659552	543	0.9274	B	Metamycoplasma cloacale	gbff
+GCF_003285045.1	4	single	750009	621	0.9153	B	[Mycoplasma] anseris	gbff
+GCF_003332325.1	4	single	814478	624	0.851	B	[Mycoplasma] phocae	gbff
+GCF_003346815.1	11	single	2684688	2621	0.9377	C	Halarcobacter bivalviorum	gbff
+GCF_003383595.3	4	single	740800	617	0.9066	B	Metamycoplasma phocicerebrale	gbff
+GCF_003391335.1	11	single	479855	438	0.8668	B	Candidatus Purcelliella pentastirinorum	gbff
+GCF_003606345.3	11	single	2186621	1837	0.7673	C	Bartonella krasnovii	gbff
+GCF_003721225.2	11	single	2887944	2837	0.9004	C	Acidithiobacillus sulfuriphilus	gbff
+GCF_003812505.1	11	single	2257431	2172	0.8588	C	Staphylococcus hominis	gbff
+GCF_003855455.1	4	single	737591	656	0.9089	B	Mycoplasma struthionis	gbff
+GCF_003932735.1	11	single	1738386	1541	0.8734	C	Rickettsiales endosymbiont of Stachyamoeba lipophora	gbff
+GCF_004216495.1	4	single	865472	688	0.9148	B	Mycoplasmopsis phocirhinis	gbff
+GCF_004328535.1	11	single	2842604	2565	0.8834	C	Kocuria marina subsp. indica	gbff
+GCF_005697565.1	11	single	782344	779	0.9292	B	Candidatus Nanosynbacter featherlites	gbff
+GCF_006228185.1	4	single	803230	631	0.905	B	Mycoplasma nasistruthionis	gbff
+GCF_006542685.1	11	single	2962376	2423	0.9033	C	Alistipes dispar	gbff
+GCF_007859615.1	4	single	959110	787	0.9072	B	Mycoplasma anserisalpingitidis	gbff
+GCF_007954605.1	11	single	1791608	1767	0.8925	C	Leuconostoc lactis	gbff
+GCF_009856525.1	11	single	864092	791	0.86	B	Neorickettsia findlayensis	gbff
+GCF_009905255.1	11	single	2668690	2628	0.8968	C	Thermoanaerobacterium aotearoense	gbff
+GCF_009936215.1	11	single	2044999	1976	0.9435	C	Athalassotoga saccharophila	gbff
+GCF_010365305.1	11	single	2896994	2683	0.8348	C	Staphylococcus ursi	gbff
+GCF_010537335.1	11	single	2488096	2411	0.8799	C	Amedibacterium intestinale	gbff
+GCF_011302915.1	11	single	2795589	2586	0.927	C	Thermomonas sp. HDW16	gbff
+GCF_012222965.1	11	single	1750491	1591	0.8987	C	Allofrancisella inopinata	gbff
+GCF_012276695.1	11	single	1365705	1467	0.961	C	Candidatus Pelagibacter giovannonii	gbff
+GCF_012562765.1	11	single	519975	451	0.889	B	Enterobacteriaceae endosymbiont of Plateumaris pusilla	gbff
+GCF_012934855.1	4	single	693115	579	0.9121	B	Mycoplasma phocoenae	gbff
+GCF_012934885.1	4	single	776009	608	0.8808	B	Mycoplasma phocoeninasale	gbff
+GCF_013008635.1	4	single	815486	673	0.8953	B	Mycoplasma miroungigenitalium	gbff
+GCF_013008815.1	4	single	779550	619	0.9105	B	Mycoplasma miroungirhinis	gbff
+GCF_013046825.1	11	single	2999687	2785	0.8416	C	Turicibacter sanguinis	gbff
+GCF_013177295.1	11	single	2419502	1951	0.8834	C	Actinomyces marmotae	gbff
+GCF_013177655.1	11	single	1923009	1835	0.908	C	Campylobacter canadensis	gbff
+GCF_013181415.1	11	single	2673932	2663	0.9214	C	Ferrovum myxofaciens	gbff
+GCF_013267695.1	11	single	2258003	2174	0.875	C	Streptococcus gallolyticus	gbff
+GCF_013377215.1	11	single	2334743	2183	0.8942	C	Mannheimia granulomatis	gbff
+GCF_014058425.1	11	single	2497143	2386	0.8841	C	Companilactobacillus pabuli	gbff
+GCF_014879295.1	11	single	2530379	2331	0.8677	C	Lentilactobacillus parabuchneri	gbff
+GCF_015100165.3	11	single	614574	509	0.7068	B	Candidatus Phytoplasma asiaticum	gbff
+GCF_015602705.1	11	single	2993055	2785	0.8554	C	Acinetobacter lwoffii	gbff
+GCF_016128095.1	11	single	2174327	2130	0.8727	C	Streptococcus dysgalactiae	gbff
+GCF_016598775.1	11	single	2564181	1981	0.8523	C	Actinomyces weissii	gbff
+GCF_017656055.1	11	single	200313	198	0.9345	A	Candidatus Nardonella dryophthoridicola	gbff
+GCF_018687595.1	11	single	1670875	1723	0.9435	C	Polynucleobacter paludilacus	gbff
+GCF_018866205.1	11	single	706973	1023	0.8639	B	Candidatus Minimicrobia vallesae	gbff
+GCF_019048645.1	11	single	2019345	1887	0.8565	C	Streptococcus mutans	gbff
+GCF_019453995.1	11	single	1918130	2024	0.8442	C	Candidatus Rhabdochlamydia oedothoracis	gbff
+GCF_019668505.1	11	single	906165	830	0.9301	B	Borrelia miyamotoi	gbff
+GCF_020447105.2	11	single	2920349	2807	0.9243	C	Demequina sp. TMPB413	gbff
+GCF_020535165.1	11	single	2585338	2637	0.828	C	Carnobacterium viridans	gbff
+GCF_020541245.1	11	single	348580	328	0.902	B	Candidatus Annandia pinicola	gbff
+GCF_020541265.1	11	single	1206213	600	0.4739	C	Candidatus Profftia lariciata	gbff
+GCF_020736045.1	11	single	1890662	1794	0.8809	C	Haemophilus influenzae	gbff
+GCF_020882015.2	11	single	907848	834	0.944	B	Candidatus Borrelia undatumii	gbff
+GCF_021491915.1	11	single	2957008	2927	0.9065	C	Paracoccus everestensis	gbff
+GCF_021654655.1	11	single	826669	734	0.8594	B	Candidatus Hydrogenosomobacter endosymbioticus	gbff
+GCF_022369475.1	11	single	2187002	2163	0.9235	C	Campylobacter sp. RM12651	gbff
+GCF_023035795.1	11	single	1579967	1615	0.8626	C	Borrelia nietonii YOR	gbff
+GCF_023299185.1	11	single	2081978	1946	0.9059	C	Vagococcus lutrae	gbff
+GCF_023380025.1	11	single	2880162	2790	0.9177	C	Sphingomonas glaciei	gbff
+GCF_023585725.1	11	single	790899	619	0.7679	B	Candidatus Blochmanniella camponoti	gbff
+GCF_023585745.1	11	single	746321	603	0.7947	B	Candidatus Blochmannia ocreatus (nom. nud.)	gbff
+GCF_023586525.1	11	single	778501	629	0.784	B	Candidatus Blochmannia vicinus (nom. nud.)	gbff
+GCF_023646285.2	11	single	1604337	1579	0.9237	C	Helicobacter colisuis	gbff
+GCF_023921165.1	11	single	2453534	2200	0.9441	C	Aquirufa antheringensis	gbff
+GCF_024297005.1	4	single	889181	701	0.9098	B	Metamycoplasma hyosynoviae	gbff
+GCF_024338845.1	4	single	981938	739	0.8985	B	Mycoplasma bradburyae	gbff
+GCF_024453815.1	11	single	2389603	2180	0.9023	C	Corynebacterium pseudogenitalium	gbff
+GCF_024498255.1	4	single	806532	674	0.9233	B	Mycoplasmopsis equigenitalium	gbff
+GCF_024722375.1	4	single	688439	593	0.9216	B	Mycoplasma iguanae	gbff
+GCF_024918955.1	4	single	869728	748	0.9085	B	Mesomycoplasma molare	gbff
+GCF_025149465.1	11	single	2528470	2349	0.8685	C	Thomasclavelia spiroformis DSM 1552	gbff
+GCF_025558425.1	11	single	2195277	2116	0.8592	C	Staphylococcus dromedarii	gbff
+GCF_025985205.1	11	single	2807142	2817	0.8551	C	Moraxella bovis	gbff
+GCF_026821955.1	11	single	762251	820	0.7514	B	Candidatus Phytoplasma rubi	gbff
+GCF_027594465.1	11	single	541927	467	0.768	B	Candidatus Phytoplasma sacchari	gbff
+GCF_027925085.1	11	single	1195152	1096	0.8877	C	Candidatus Borrelia fainii	gbff
+GCF_027925265.1	4	single	643039	573	0.9296	B	Hepatoplasma crinochetorum (SeqCode)	gbff
+GCF_027946175.1	11	single	1940884	1979	0.9431	C	Nitratiruptor tergarcus DSM 16512	gbff
+GCF_029854295.1	4	single	973223	823	0.9158	B	Mesomycoplasma lagogenitalium	gbff
+GCF_029910555.1	11	single	231767	207	0.8527	A	Candidatus Psyllophila symbiotica	gbff
+GCF_029982035.1	11	single	2000552	2252	0.8563	C	Candidatus Megaera polyxenophila	gbff
+GCF_030159915.1	11	single	2974279	2951	0.9161	C	Lentibacter algarum	gbff
+GCF_030227225.2	11	single	2537705	2405	0.8862	C	Corynebacterium rhinophilum	gbff
+GCF_030444335.1	11	single	2587874	2392	0.9178	C	Polaribacter huanghezhanensis	gbff
+GCF_030758635.1	11	single	2447942	2159	0.8598	C	Gilliamella apis	gbff
+GCF_033372575.1	11	single	156922	142	0.9113	A	Candidatus Shikimatogenerans bostrichidophilus	gbff
+GCF_035187685.1	11	single	559940	456	0.7568	B	Phytoplasma sp.	gbff
+GCF_035990065.1	11	single	2735685	2366	0.8848	C	Kocuria rhizophila	gbff
+GCF_036320655.1	11	single	2916423	2420	0.8369	C	Porphyromonas pogonae	gbff
+GCF_036632915.2	11	single	2955389	2866	0.8535	C	Faecalibacterium taiwanense	gbff
+GCF_037013405.1	11	single	804253	826	0.9256	B	Candidatus Nanosynbacter sp. BB002	gbff
+GCF_037482225.1	4	single	833262	662	0.91	B	[Mycoplasma] gypis	gbff
+GCF_038505995.1	11	single	778308	802	0.7999	B	Candidatus Phytoplasma asteris	gbff
+GCF_038592975.1	11	single	2818672	2858	0.8744	C	Bacillus sp. FSL W7-1360	gbff
+GCF_040435965.1	11	single	2981956	2812	0.8369	C	Lactiplantibacillus plantarum	gbff
+GCF_041026625.1	4	single	751767	600	0.8994	B	Metamycoplasma spumans	gbff
+GCF_041199985.1	11	single	2508032	2390	0.8407	C	Leptotrichia alba	gbff
+GCF_041200005.1	11	single	2133651	2157	0.8706	C	Leptotrichia rugosa	gbff
+GCF_041504385.1	11	single	2176180	2023	0.9261	C	Fervidobacterium gondwanense	gbff
+GCF_041735015.1	11	single	1461042	1517	0.9238	C	Campylobacter bilis	gbff
+GCF_043161975.1	11	single	2552120	2337	0.9133	C	Corynebacterium lehmanniae	gbff
+GCF_044813075.1	11	single	2614870	2464	0.9112	C	Kytococcus sedentarius	gbff
+GCF_045160055.1	4	single	806567	691	0.9227	B	Metamycoplasma faucium	gbff
+GCF_045276915.1	4	single	737137	660	0.922	B	Mesomycoplasma moatsii	gbff
+GCF_045348795.1	11	single	1675552	1563	0.9053	C	Peptoniphilus lacrimalis	gbff
+GCF_046523945.1	11	single	2740046	2594	0.8768	C	Faucicola mancuniensis	gbff
+GCF_046603865.1	11	single	2576134	2319	0.864	C	Alistipes putredinis	gbff
+GCF_046603965.1	11	single	2297660	2191	0.8647	C	Anaerofustis stercorihominis	gbff
+GCF_046774455.1	4	single	758899	636	0.9224	B	Metamycoplasma buccale	gbff
+GCF_047159375.1	11	single	229822	214	0.8791	A	Enterobacterales bacterium endosymbiont of Anomoneura mori	gbff
+GCF_047730175.1	11	single	2860992	2544	0.9061	C	Candidatus Marifrigoribacter sp. Uisw_064	gbff
+GCF_048074515.1	4	single	885996	676	0.9017	B	Mycoplasma paraquilae	gbff
+GCF_048074655.1	4	single	887399	699	0.8962	B	Mycoplasma haliaeeti	gbff
+GCF_048076865.1	4	single	823238	601	0.901	B	Mycoplasma razini	gbff
+GCF_048076875.1	4	single	844529	652	0.9032	B	Mycoplasma milvi	gbff
+GCF_048961765.1	11	single	2998293	2918	0.8551	C	Furfurilactobacillus cerevisiae	gbff
+GCF_049478495.1	4	single	1966006	1841	0.8576	C	Mycoplasma sp. P36-A1	gbff
+GCF_050500285.1	11	single	1697064	1665	0.8768	C	Fructilactobacillus sp. Tb1	gbff
+GCF_050920755.1	11	single	2743850	2596	0.8964	C	Oligella sp. MSHR50489EDL	gbff
+GCF_051052285.1	4	single	832612	652	0.9167	B	Mesomycoplasma conjunctivae	gbff
+GCF_051200845.1	11	single	2870669	2688	0.9016	C	Tenacibaculum sp. A30	gbff
+GCF_052161755.1	11	single	1684873	1279	0.8652	C	Umbribacter vaginalis	gbff
+GCF_052828485.1	11	single	2967397	2737	0.8838	C	Pasteurella testudinis	gbff
+GCF_053760525.1	11	single	123178	142	0.944	A	Candidatus Vidania fulgoroideorum	gbff
+GCF_054086365.1	4	single	850126	657	0.9264	B	Mycoplasmopsis gallinarum	gbff
+GCF_054331775.1	11	single	2037683	1950	0.871	C	Limosilactobacillus ingluviei	gbff
+GCF_054401105.1	11	single	2998337	2809	0.9062	C	Corynebacterium sp. S7	gbff
+GCF_055379195.1	11	single	2415800	2462	0.8918	C	Salinicoccus jeotgali	gbff
+GCF_055381725.1	11	single	2265687	2584	0.9161	C	Desulfonauticus autotrophicus	gbff
+GCF_055390565.1	11	single	2355962	2245	0.9256	C	Aminobacterium thunnarium	gbff
+GCF_055395615.1	11	single	980125	780	0.7911	B	Azobacteroides sp. (SeqCode)	gbff
+GCF_056032965.2	11	single	2104404	2088	0.8879	C	Aceticella sp. 75b-Ac	gbff
+GCF_056388415.1	4	single	977684	781	0.9142	B	Mycoplasmopsis alligatoris A21JP2	gbff
+GCF_056504655.1	11	single	782702	757	0.7814	B	Mulberry dwarf phytoplasma	gbff
+GCF_056790205.1	11	single	866627	688	0.7772	B	Candidatus Insignibacter tubulum	gbff
+GCF_057838485.1	11	single	2350154	2197	0.8994	C	Epilithonimonas sp. KH_059	gbff
+GCF_059934915.1	11	single	789959	619	0.7689	B	Candidatus Blochmannia americanus (nom. nud.)	gbff
+GCF_059935855.1	11	single	790354	626	0.7698	B	Candidatus Blochmannia sayi (nom. nud.)	gbff
+GCF_061246175.1	11	single	1845393	1792	0.9212	C	Caldimicrobium sp.	gbff
+GCF_062050979.1	11	single	1742955	1548	0.8728	C	Helcococcus sp. HG-01	gbff
+GCF_062073207.1	11	single	793855	609	0.7475	B	Candidatus Blochmanniella sp. C-365	gbff
+GCF_062073233.1	11	single	790749	623	0.7691	B	Candidatus Blochmannia novaeboracensis (nom. nud.)	gbff
+GCF_062073244.1	11	single	794965	627	0.7669	B	Candidatus Blochmannia laevigata (nom. nud.)	gbff
+GCF_062119827.1	11	single	2901817	2733	0.897	C	Gallibacterium anatis	gbff
+GCF_900048045.1	11	single	352837	282	0.7621	B	Candidatus Mikella endobia	gbff
+GCF_900187085.1	11	single	2384128	2150	0.8377	C	Streptococcus merionis	gbff
+GCF_900187285.1	11	single	2041290	1832	0.8805	C	Veillonella rodentium	gbff
+GCF_900476035.1	11	single	2022832	1885	0.8867	C	Aggregatibacter segnis ATCC 33393	gbff
+GCF_900476065.1	4	single	838863	756	0.9031	B	Mesomycoplasma hyorhinis	gbff
+GCF_900476085.1	4	single	981408	778	0.8934	B	Mycoplasmoides gallisepticum	gbff
+GCF_900476105.1	4	single	832213	663	0.8913	B	Mycoplasmopsis edwardii	gbff
+GCF_900476125.1	4	single	821059	655	0.8758	B	Metamycoplasma alkalescens	gbff
+GCF_900478035.1	11	single	2335089	2176	0.904	C	Corynebacterium renale	gbff
+GCF_900635775.1	11	single	2230476	2084	0.8837	C	Avibacterium volantium	gbff
+GCF_900636475.1	11	single	1953654	1869	0.879	C	Streptococcus anginosus	gbff
+GCF_900660465.1	4	single	823017	768	0.9124	B	Mycoplasmoides pneumoniae	gbff
+GCF_900660515.1	4	single	922012	738	0.8798	B	Mycoplasmopsis bovirhinis	gbff
+GCF_900660525.1	4	single	841512	703	0.9073	B	Mycoplasmopsis bovigenitalium	gbff
+GCF_900660675.1	4	single	966675	765	0.9148	B	Mycoplasmopsis columboralis	gbff
+GCF_900660685.1	4	single	776661	604	0.9171	B	Mycoplasmopsis columbina	gbff
+GCF_900660695.1	4	single	644173	522	0.9332	B	Mycoplasmopsis meleagridis	gbff
+GCF_902860225.1	11	single	292520	311	0.944	A	Candidatus Azoamicus ciliaticola	gbff
+GCF_940143175.1	11	single	1908712	1791	0.8956	C	Erysipelothrix amsterdamensis	gbff
+GCF_951805245.1	11	single	622378	541	0.8588	B	Candidatus Cytomitobacter primus	gbff
+GCF_964019745.1	11	single	336619	298	0.8306	B	Candidatus Zinderia endosymbiont of Aphrophora alni	gbff
+GCF_964026685.1	4	single	755758	619	0.8182	B	Candidatus Providencia siddallii	gbff
+GCF_964030875.1	11	single	288648	266	0.8155	A	Candidatus Walczuchella endosymbiont of Icerya purchasi	gbff
+GCF_964031255.1	11	single	144066	203	0.8281	A	Candidatus Tremblayella endosymbiont of Pseudococcus viburni	gbff
+GCF_964059955.1	11	single	472091	384	0.7995	B	Sodalis-like secondary symbiont of Drepanosiphum platanoidis	gbff
+GCF_965228985.1	11	single	2921755	2767	0.9127	C	Oceanicaulis sp.	gbff
+GCF_965601485.1	11	single	2126250	2037	0.8857	C	Novimethylotenera aquatica (SeqCode)	gbff
+GCF_982374745.1	11	single	2554702	2430	0.8449	C	Marinilactibacillus psychrotolerans	gbff
+GCF_984569115.1	11	single	2971826	2606	0.8483	C	Gilliamella apicola	gbff
+GCF_988238605.1	11	single	2979045	2789	0.8841	C	Pseudoflavonifractor gallinarum	gbff
+GCF_988239865.1	11	single	2454008	2197	0.8659	C	Megasphaera sp. NM10	gbff
+TIERE_20kb_r1	11	single	4641652	4480	0.8772	E	E. coli fragmented N50~20kb rep1	inferred
+TIERE_20kb_r2	11	single	4641652	4503	0.8769	E	E. coli fragmented N50~20kb rep2	inferred
+TIERE_2kb_r1	4	single	4641266	5874	0.8806	E	E. coli fragmented N50~2kb rep1	inferred
+TIERE_2kb_r2	4	single	4641352	5829	0.8801	E	E. coli fragmented N50~2kb rep2	inferred
+TIERE_50kb_r1	11	single	4641652	4395	0.8771	E	E. coli fragmented N50~50kb rep1	inferred
+TIERE_50kb_r2	11	single	4641652	4393	0.8769	E	E. coli fragmented N50~50kb rep2	inferred
+TIERE_5kb_r1	4	single	4641652	4777	0.8782	E	E. coli fragmented N50~5kb rep1	inferred
+TIERE_5kb_r2	4	single	4641652	4824	0.8783	E	E. coli fragmented N50~5kb rep2	inferred
+TIERG_1975_70pct_r1	4	single	189648	184	0.8705	G	Ca. Uzinura diaspidicola 70% recovered rep1	inferred
+TIERG_1975_70pct_r2	11	single	189648	180	0.8954	G	Ca. Uzinura diaspidicola 70% recovered rep2	inferred
+TIERG_1975_70pct_r3	11	single	184411	168	0.8834	G	Ca. Uzinura diaspidicola 70% recovered rep3	inferred
+TIERG_1975_80pct_r1	4	single	210751	198	0.8817	G	Ca. Uzinura diaspidicola 80% recovered rep1	inferred
+TIERG_1975_80pct_r2	4	single	210751	202	0.8759	G	Ca. Uzinura diaspidicola 80% recovered rep2	inferred
+TIERG_1975_80pct_r3	4	single	210720	201	0.877	G	Ca. Uzinura diaspidicola 80% recovered rep3	inferred
+TIERG_1975_85pct_r1	11	single	221256	219	0.903	G	Ca. Uzinura diaspidicola 85% recovered rep1	inferred
+TIERG_1975_85pct_r2	4	single	221287	205	0.8733	G	Ca. Uzinura diaspidicola 85% recovered rep2	inferred
+TIERG_1975_85pct_r3	4	single	221256	206	0.9025	G	Ca. Uzinura diaspidicola 85% recovered rep3	inferred
+TIERG_1975_90pct_r1	4	single	242328	227	0.8727	G	Ca. Uzinura diaspidicola 90% recovered rep1	inferred
+TIERG_1975_90pct_r2	11	single	237091	225	0.9124	G	Ca. Uzinura diaspidicola 90% recovered rep2	inferred
+TIERG_1975_90pct_r3	4	single	237091	225	0.8758	G	Ca. Uzinura diaspidicola 90% recovered rep3	inferred
+TIERG_1975_95pct_r1	4	single	247627	236	0.8782	G	Ca. Uzinura diaspidicola 95% recovered rep1	inferred
+TIERG_1975_95pct_r2	4	single	247596	228	0.8792	G	Ca. Uzinura diaspidicola 95% recovered rep2	inferred
+TIERG_1975_95pct_r3	4	single	247596	229	0.8805	G	Ca. Uzinura diaspidicola 95% recovered rep3	inferred
+TIERG_5845_70pct_r1	11	single	3241652	3053	0.8803	G	E. coli K-12 70% recovered rep1	inferred
+TIERG_5845_70pct_r2	11	single	3241652	3072	0.8734	G	E. coli K-12 70% recovered rep2	inferred
+TIERG_5845_70pct_r3	11	single	3241652	3062	0.8794	G	E. coli K-12 70% recovered rep3	inferred
+TIERG_5845_80pct_r1	11	single	3716652	3493	0.878	G	E. coli K-12 80% recovered rep1	inferred
+TIERG_5845_80pct_r2	4	single	3716652	3344	0.8787	G	E. coli K-12 80% recovered rep2	inferred
+TIERG_5845_80pct_r3	11	single	3716652	3484	0.878	G	E. coli K-12 80% recovered rep3	inferred
+TIERG_5845_85pct_r1	11	single	3950000	3688	0.8776	G	E. coli K-12 85% recovered rep1	inferred
+TIERG_5845_85pct_r2	11	single	3950000	3680	0.8783	G	E. coli K-12 85% recovered rep2	inferred
+TIERG_5845_85pct_r3	4	single	3941652	3529	0.8759	G	E. coli K-12 85% recovered rep3	inferred
+TIERG_5845_90pct_r1	11	single	4166652	3873	0.8769	G	E. coli K-12 90% recovered rep1	inferred
+TIERG_5845_90pct_r2	11	single	4175000	3885	0.8772	G	E. coli K-12 90% recovered rep2	inferred
+TIERG_5845_90pct_r3	11	single	4166652	3893	0.879	G	E. coli K-12 90% recovered rep3	inferred
+TIERG_5845_95pct_r1	11	single	4416652	4124	0.8775	G	E. coli K-12 95% recovered rep1	inferred
+TIERG_5845_95pct_r2	11	single	4416652	4117	0.8767	G	E. coli K-12 95% recovered rep2	inferred
+TIERG_5845_95pct_r3	11	single	4416652	4098	0.8768	G	E. coli K-12 95% recovered rep3	inferred

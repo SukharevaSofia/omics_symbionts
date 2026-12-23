@@ -1,0 +1,387 @@
+accession	tier	organism	species	genome_size	source	host	refseq_category	recovered_fraction
+GCF_000287275.1	A	Candidatus Carsonella ruddii HC isolate Thao2000	Ca. Carsonella ruddii	166163	refseq		reference genome	
+GCF_001447915.1	A	Candidatus Karelsulcia muelleri	Ca. Karelsulcia muelleri	190657	refseq		reference genome	
+GCF_053760525.1	A	Candidatus Vidania fulgoroideorum	Ca. Vidania fulgoroideorum	123178	refseq		reference genome	
+GCF_000331975.1	A	Candidatus Uzinura diaspidicola str. ASNER	Ca. Uzinura diaspidicola	263431	refseq		reference genome	
+GCF_017656055.1	A	Candidatus Nardonella dryophthoridicola	Ca. Nardonella dryophthoridicola	200313	refseq		na	
+GCF_902860225.1	A	Candidatus Azoamicus ciliaticola	Ca. Azoamicus ciliaticola	292520	refseq		reference genome	
+GCF_029910555.1	A	Candidatus Psyllophila symbiotica	Ca. Psyllophila symbiotica	231767	refseq		reference genome	
+GCF_033372575.1	A	Candidatus Shikimatogenerans bostrichidophilus	Ca. Shikimatogenerans bostrichidophilus	156922	refseq		reference genome	
+GCF_964030875.1	A	Candidatus Walczuchella endosymbiont of Icerya purchasi	Ca. Walczuchella endosymbiont	288648	refseq		reference genome	
+GCF_964031255.1	A	Candidatus Tremblayella endosymbiont of Pseudococcus viburni	Ca. Tremblayella endosymbiont	144066	refseq		reference genome	
+GCF_047159375.1	A	Enterobacterales bacterium endosymbiont of Anomoneura mori	Enterobacterales bacterium	229822	refseq		reference genome	
+GCA_900091925.1	A	Pseudomonas aeruginosa	Pseudomonas aeruginosa	72778	genbank		na	
+GCA_964262805.1	A	Acinetobacter baumannii	Acinetobacter baumannii	248900	genbank		na	
+GCA_964262435.1	A	Enterobacter cloacae	Enterobacter cloacae	64593	genbank		na	
+GCA_964262685.1	A	Klebsiella oxytoca	Klebsiella oxytoca	290376	genbank		na	
+GCA_964262495.1	A	Morganella morganii	Morganella morganii	92055	genbank		na	
+GCA_023066315.1	A	Providencia stuartii	Providencia stuartii	111974	genbank		na	
+GCA_964262345.1	A	Serratia marcescens	Serratia marcescens	223156	genbank		na	
+GCA_964264605.1	A	Bacteroides thetaiotaomicron	Bacteroides thetaiotaomicron	56726	genbank		na	
+GCA_036897085.1	A	Glutamicibacter nicotianae	Glutamicibacter nicotianae	84005	genbank		na	
+GCA_900010175.1	A	Candidatus Tremblayella princeps	Ca. Tremblayella princeps	144042	genbank		na	
+GCA_964264565.1	A	Phocaeicola dorei	Phocaeicola dorei	43396	genbank		na	
+GCA_000699475.1	A	Candidatus Hodgkinia cicadicola	Ca. Hodgkinia cicadicola	150297	genbank		na	
+GCA_000147015.1	A	Candidatus Zinderia insecticola CARI	Ca. Zinderia insecticola	208564	genbank		na	
+GCA_000220965.1	A	Candidatus Tremblaya princeps PCVAL	Ca. Tremblaya princeps	138931	genbank		na	
+GCA_002290365.1	A	Candidatus Nasuia deltocephalincola	Ca. Nasuia deltocephalincola	144602	genbank		na	
+GCA_000412755.1	A	Candidatus Tremblaya phenacola PAVE	Ca. Tremblaya phenacola	171500	genbank		na	
+GCA_000442605.1	A	Candidatus Nasuia deltocephalinicola str. NAS-ALF	Ca. Nasuia deltocephalinicola	112091	genbank		na	
+GCA_052399835.1	A	Enterobacteriaceae bacterium	Enterobacteriaceae bacterium	238558	genbank		na	
+GCA_040364765.1	A	Flavobacteriales endosymbiont of Rhyzopertha dominica	Flavobacteriales endosymbiont	173251	genbank		na	
+GCA_015697925.1	A	Candidatus Pinguicoccus supinus	Ca. Pinguicoccus supinus	163218	genbank		na	
+GCA_030867835.1	A	Candidatus Organicella extenuata	Ca. Organicella extenuata	158228	genbank		na	
+GCA_907166785.1	A	Salmonella enterica subsp. enterica serovar 4,5,12:i:-	Salmonella enterica	297486	genbank		na	
+GCA_037094695.1	A	Candidatus Shikimatogenerans sp. Tmey	Ca. Shikimatogenerans sp.	161204	genbank		na	
+GCF_003383595.3	B	Metamycoplasma phocicerebrale	Metamycoplasma phocicerebrale	740800	refseq		reference genome	
+GCF_024297005.1	B	Metamycoplasma hyosynoviae	Metamycoplasma hyosynoviae	889181	refseq		reference genome	
+GCF_024498255.1	B	Mycoplasmopsis equigenitalium	Mycoplasmopsis equigenitalium	806532	refseq		reference genome	
+GCF_054086365.1	B	Mycoplasmopsis gallinarum	Mycoplasmopsis gallinarum	850126	refseq		na	
+GCF_000875755.1	B	Mycoplasma yeatsii GM274B	Mycoplasma yeatsii	895051	refseq		reference genome	
+GCF_048074515.1	B	Mycoplasma paraquilae	Mycoplasma paraquilae	885996	refseq		na	
+GCF_007859615.1	B	Mycoplasma anserisalpingitidis	Mycoplasma anserisalpingitidis	959110	refseq		reference genome	
+GCF_001534665.1	B	Candidatus Arsenophonus lipoptenae	Ca. Arsenophonus lipoptenae	836724	refseq		reference genome	
+GCF_002776555.1	B	Candidatus Legionella polyplacis	Ca. Legionella polyplacis	529746	refseq		reference genome	
+GCF_023586525.1	B	Candidatus Blochmannia vicinus (nom. nud.)	Ca. Blochmannia vicinus	778501	refseq		na	
+GCA_964262265.1	B	Citrobacter freundii	Citrobacter freundii	313496	genbank		na	
+GCF_038505995.1	B	Candidatus Phytoplasma asteris	Ca. Phytoplasma asteris	778308	refseq		reference genome	
+GCF_035187685.1	B	Phytoplasma sp.	Phytoplasma sp.	559940	refseq		na	
+GCF_000179035.2	B	Mycoplasma suis str. Illinois	Mycoplasma suis	742431	refseq		reference genome	
+GCF_900476065.1	B	Mesomycoplasma hyorhinis	Mesomycoplasma hyorhinis	838863	refseq		reference genome	
+GCA_015256915.3	B	Saccharimonas sp. (SeqCode)	Saccharimonas sp.	637739	genbank		na	
+GCA_000238995.1	B	Mycoplasma haemocanis str. Illinois	Mycoplasma haemocanis	919992	genbank		na	
+GCF_062073233.1	B	Candidatus Blochmannia novaeboracensis (nom. nud.)	Ca. Blochmannia novaeboracensis	790749	refseq		na	
+GCF_026821955.1	B	Candidatus Phytoplasma rubi	Ca. Phytoplasma rubi	762251	refseq		reference genome	
+GCF_000508245.1	B	Mycoplasma ovis str. Michigan	Mycoplasma ovis	702511	refseq		reference genome	
+GCF_048074655.1	B	Mycoplasma haliaeeti	Mycoplasma haliaeeti	887399	refseq		na	
+GCF_048076875.1	B	Mycoplasma milvi	Mycoplasma milvi	844529	refseq		na	
+GCF_000007365.1	B	Buchnera aphidicola str. Sg (Schizaphis graminum)	Buchnera aphidicola	641454	refseq		reference genome	
+GCF_012934885.1	B	Mycoplasma phocoeninasale	Mycoplasma phocoeninasale	776009	refseq		reference genome	
+GCF_000025845.1	B	Mycoplasma crocodyli MP145	Mycoplasma crocodyli	934379	refseq		reference genome	
+GCA_988217875.1	B	Candidatus Microgenomatia bacterium	Ca. Microgenomatia bacterium	946858	genbank		na	
+GCF_037013405.1	B	Candidatus Nanosynbacter sp. BB002	Ca. Nanosynbacter sp.	804253	refseq		na	
+GCA_023934045.1	B	Candidatus Phytoplasma vitis	Ca. Phytoplasma vitis	654223	genbank		na	
+GCF_037482225.1	B	[Mycoplasma] gypis	[Mycoplasma] gypis	833262	refseq		reference genome	
+GCF_020541245.1	B	Candidatus Annandia pinicola	Ca. Annandia pinicola	348580	refseq		reference genome	
+GCF_000239475.1	B	Borreliella garinii BgVir	Borreliella garinii	993811	refseq		reference genome	
+GCF_056504655.1	B	Mulberry dwarf phytoplasma	Mulberry dwarf	782702	refseq		na	
+GCA_988218615.1	B	Candidatus Nanopelagicus sp.	Ca. Nanopelagicus sp.	995044	genbank		na	
+GCF_000767725.1	B	Metamycoplasma hominis ATCC 27545	Metamycoplasma hominis	715165	refseq		reference genome	
+GCF_000008205.1	B	Mesomycoplasma hyopneumoniae J	Mesomycoplasma hyopneumoniae	897405	refseq		reference genome	
+GCA_018866225.1	B	Candidatus Minimicrobia naudis	Ca. Minimicrobia naudis	708351	genbank		na	
+GCF_000247565.1	B	Wigglesworthia glossinidia endosymbiont of Glossina morsitans morsitans (Yale colony)	Wigglesworthia glossinidia	719535	refseq		reference genome	
+GCF_001547975.1	B	Mycoplasmopsis arginini	Mycoplasmopsis arginini	678592	refseq		reference genome	
+GCA_977879355.1	B	Binatia bacterium	Binatia bacterium	974388	genbank		na	
+GCF_012562765.1	B	Enterobacteriaceae endosymbiont of Plateumaris pusilla	Enterobacteriaceae endosymbiont	519975	refseq		reference genome	
+GCF_003285045.1	B	[Mycoplasma] anseris	[Mycoplasma] anseris	750009	refseq		reference genome	
+GCF_006228185.1	B	Mycoplasma nasistruthionis	Mycoplasma nasistruthionis	803230	refseq		reference genome	
+GCF_024338845.1	B	Mycoplasma bradburyae	Mycoplasma bradburyae	981938	refseq		reference genome	
+GCA_001029635.1	B	Candidatus Wolfebacteria bacterium GW2011_GWB1_47_1	Ca. Wolfebacteria bacterium	984447	genbank		na	
+GCF_056790205.1	B	Candidatus Insignibacter tubulum	Ca. Insignibacter tubulum	866627	refseq		reference genome	
+GCF_003269445.1	B	Metamycoplasma cloacale	Metamycoplasma cloacale	659552	refseq		reference genome	
+GCA_016699915.1	B	Neisseriales bacterium	Neisseriales bacterium	912463	genbank		na	
+GCF_003391335.1	B	Candidatus Purcelliella pentastirinorum	Ca. Purcelliella pentastirinorum	479855	refseq		reference genome	
+GCA_027943885.1	B	Candidatus Tyloplasma litorale	Ca. Tyloplasma litorale	615622	genbank		na	
+GCF_000340825.1	B	Candidatus Kinetoplastidibacterium crithidiae TCC036E	Ca. Kinetoplastidibacterium crithidiae	821930	refseq		reference genome	
+GCF_041026625.1	B	Metamycoplasma spumans	Metamycoplasma spumans	751767	refseq		reference genome	
+GCF_002290085.1	B	Mesoplasma chauliocola	Mesoplasma chauliocola	854780	refseq		reference genome	
+GCA_029457555.1	B	Candidatus Phytoplasma citri	Ca. Phytoplasma citri	670073	genbank		na	
+GCF_027594465.1	B	Candidatus Phytoplasma sacchari	Ca. Phytoplasma sacchari	541927	refseq		reference genome	
+GCA_029746895.1	B	Candidatus Phytoplasma pruni	Ca. Phytoplasma pruni	709895	genbank		na	
+GCA_061245315.1	B	Minisyncoccales bacterium	Minisyncoccales bacterium	686012	genbank		na	
+GCF_003855455.1	B	Mycoplasma struthionis	Mycoplasma struthionis	737591	refseq		reference genome	
+GCF_900660675.1	B	Mycoplasmopsis columboralis	Mycoplasmopsis columboralis	966675	refseq		reference genome	
+GCA_001029775.1	B	Candidatus Campbellbacteria bacterium GW2011_OD1_34_28	Ca. Campbellbacteria bacterium	752630	genbank		na	
+GCF_000012225.1	B	Aster yellows witches'-broom phytoplasma AYWB	Aster yellows	723970	refseq		na	
+GCF_000340795.1	B	Candidatus Kinetoplastidibacterium desouzai TCC079E	Ca. Kinetoplastidibacterium desouzai	833125	refseq		reference genome	
+GCF_900048045.1	B	Candidatus Mikella endobia	Ca. Mikella endobia	352837	refseq		reference genome	
+GCF_000741005.1	B	Borreliella afzelii Tom3107	Borreliella afzelii	987652	refseq		reference genome	
+GCF_046774455.1	B	Metamycoplasma buccale	Metamycoplasma buccale	758899	refseq		reference genome	
+GCF_964026685.1	B	Candidatus Providencia siddallii	Ca. Providencia siddallii	755758	refseq		reference genome	
+GCA_001307505.2	B	Candidatus Phytoplasma australasiaticum subsp. taiwanense	Ca. Phytoplasma australasiaticum	639808	genbank		na	
+GCF_000328725.1	B	Mycoplasmopsis cynos C142	Mycoplasmopsis cynos	998123	refseq		reference genome	
+GCA_027925225.1	B	Candidatus Hepatoplasma vulgare	Ca. Hepatoplasma vulgare	662108	genbank		na	
+GCF_000196075.1	B	Tropheryma whipplei TW08/27	Tropheryma whipplei	925938	refseq		reference genome	
+GCA_045401115.1	B	Candidatus Phycocordibacter aenigmaticus	Ca. Phycocordibacter aenigmaticus	721362	genbank		na	
+GCF_018866205.1	B	Candidatus Minimicrobia vallesae	Ca. Minimicrobia vallesae	706973	refseq		reference genome	
+GCF_056388415.1	B	Mycoplasmopsis alligatoris A21JP2	Mycoplasmopsis alligatoris	977684	refseq		reference genome	
+GCA_000281235.1	B	Candidatus Mycoplasma haematolamae str. Purdue	Ca. Mycoplasma haematolamae	756845	genbank		na	
+GCF_013008635.1	B	Mycoplasma miroungigenitalium	Mycoplasma miroungigenitalium	815486	refseq		reference genome	
+GCF_005697565.1	B	Candidatus Nanosynbacter featherlites	Ca. Nanosynbacter featherlites	782344	refseq		reference genome	
+GCF_045160055.1	B	Metamycoplasma faucium	Metamycoplasma faucium	806567	refseq		reference genome	
+GCF_029854295.1	B	Mesomycoplasma lagogenitalium	Mesomycoplasma lagogenitalium	973223	refseq		reference genome	
+GCF_003268615.1	B	Blattabacterium clevelandi	Blattabacterium clevelandi	620771	refseq		reference genome	
+GCF_002865545.1	B	Spiroplasma monobiae MQ-1	Spiroplasma monobiae	891575	refseq		reference genome	
+GCF_000815065.1	B	Mesomycoplasma flocculare ATCC 27399	Mesomycoplasma flocculare	778866	refseq		reference genome	
+GCF_020882015.2	B	Candidatus Borrelia undatumii	Ca. Borrelia undatumii	907848	refseq		reference genome	
+GCF_059934915.1	B	Candidatus Blochmannia americanus (nom. nud.)	Ca. Blochmannia americanus	789959	refseq		na	
+GCA_016699465.1	B	Candidatus Campbelliibacteriota bacterium	Ca. Campbelliibacteriota bacterium	811376	genbank		na	
+GCF_900660465.1	B	Mycoplasmoides pneumoniae	Mycoplasmoides pneumoniae	823017	refseq		reference genome	
+GCF_000441555.1	B	Candidatus Profftella armatura	Ca. Profftella armatura	464857	refseq		reference genome	
+GCF_023585725.1	B	Candidatus Blochmanniella camponoti	Ca. Blochmanniella camponoti	790899	refseq		reference genome	
+GCF_024722375.1	B	Mycoplasma iguanae	Mycoplasma iguanae	688439	refseq		reference genome	
+GCF_048076865.1	B	Mycoplasma razini	Mycoplasma razini	823238	refseq		reference genome	
+GCF_900476125.1	B	Metamycoplasma alkalescens	Metamycoplasma alkalescens	821059	refseq		reference genome	
+GCF_062073244.1	B	Candidatus Blochmannia laevigata (nom. nud.)	Ca. Blochmannia laevigata	794965	refseq		na	
+GCF_000277795.1	B	Mycoplasma wenyonii str. Massachusetts	Mycoplasma wenyonii	650228	refseq		reference genome	
+GCF_023585745.1	B	Candidatus Blochmannia ocreatus (nom. nud.)	Ca. Blochmannia ocreatus	746321	refseq		na	
+GCF_002749675.1	B	Mesoplasma entomophilum	Mesoplasma entomophilum	847967	refseq		reference genome	
+GCA_000009845.1	B	Onion yellows phytoplasma OY-M	Onion yellows	853092	genbank		na	
+GCF_013008815.1	B	Mycoplasma miroungirhinis	Mycoplasma miroungirhinis	779550	refseq		reference genome	
+GCF_900660515.1	B	Mycoplasmopsis bovirhinis	Mycoplasmopsis bovirhinis	922012	refseq		reference genome	
+GCF_000019345.1	B	Ureaplasma parvum serovar 3 str. ATCC 27815	Ureaplasma parvum	751679	refseq		reference genome	
+GCF_000364725.1	B	Candidatus Moranella endobia PCVAL	Ca. Moranella endobia	538203	refseq		reference genome	
+GCA_002215425.1	B	Candidatus Malacoplasma girerdii	Ca. Malacoplasma girerdii	629409	genbank		na	
+GCF_059935855.1	B	Candidatus Blochmannia sayi (nom. nud.)	Ca. Blochmannia sayi	790354	refseq		na	
+GCF_000524555.1	B	Mesomycoplasma bovoculi M165/69	Mesomycoplasma bovoculi	760240	refseq		reference genome	
+GCA_013372025.1	B	Rapeseed phyllody phytoplasma	Rapeseed phyllody	829546	genbank		na	
+GCA_049177145.1	B	Mycoplasmoidaceae bacterium	Mycoplasmoidaceae bacterium	678574	genbank		na	
+GCF_000969765.1	B	Mycoplasmopsis synoviae ATCC 25204	Mycoplasmopsis synoviae	846495	refseq		reference genome	
+GCF_045276915.1	B	Mesomycoplasma moatsii	Mesomycoplasma moatsii	737137	refseq		reference genome	
+GCA_001729625.1	B	bacterium AB1	bacterium AB1	593366	genbank		na	
+GCF_000439455.1	B	Spiroplasma diminutum CUAS-1	Spiroplasma diminutum	945296	refseq		reference genome	
+GCF_001242845.1	B	Candidatus Westeberhardia cardiocondylae	Ca. Westeberhardia cardiocondylae	532684	refseq		reference genome	
+GCF_051052285.1	B	Mesomycoplasma conjunctivae	Mesomycoplasma conjunctivae	832612	refseq		na	
+GCF_055395615.1	B	Azobacteroides sp. (SeqCode)	Azobacteroides sp.	980125	refseq		na	
+GCF_964019745.1	B	Candidatus Zinderia endosymbiont of Aphrophora alni	Ca. Zinderia endosymbiont	336619	refseq		reference genome	
+GCA_988218365.1	B	Candidatus Methylopumilus sp.	Ca. Methylopumilus sp.	755120	genbank		na	
+GCF_900476085.1	B	Mycoplasmoides gallisepticum	Mycoplasmoides gallisepticum	981408	refseq		reference genome	
+GCF_002804105.1	B	Mesoplasma melaleucae	Mesoplasma melaleucae	845295	refseq		reference genome	
+GCA_000953435.1	B	Johnevansia muelleri (SeqCode)	Johnevansia muelleri	357498	genbank		na	
+GCA_051397825.1	B	Lettuce witches'-broom phytoplasma	Lettuce witches'-broom	664119	genbank		na	
+GCA_030127385.1	B	Candidatus Phytoplasma cynodontis	Ca. Phytoplasma cynodontis	498922	genbank		na	
+GCF_021654655.1	B	Candidatus Hydrogenosomobacter endosymbioticus	Ca. Hydrogenosomobacter endosymbioticus	826669	refseq		reference genome	
+GCF_012934855.1	B	Mycoplasma phocoenae	Mycoplasma phocoenae	693115	refseq		reference genome	
+GCA_045401155.1	B	Candidatus Minusculum obligatum	Ca. Minusculum obligatum	578798	genbank		na	
+GCF_000013165.1	B	Ehrlichia sennetsu str. Miyayama	Ehrlichia sennetsu	859006	refseq		reference genome	
+GCF_062073207.1	B	Candidatus Blochmanniella sp. C-365	Ca. Blochmanniella sp.	793855	refseq		na	
+GCA_002135175.2	B	Candidatus Spiroplasma holothuricola	Ca. Spiroplasma holothuricola	424539	genbank		na	
+GCF_000022525.1	B	Neorickettsia risticii str. Illinois	Neorickettsia risticii	879977	refseq		reference genome	
+GCF_000331065.1	B	Candidatus Blochmanniella chromaiodes str. 640	Ca. Blochmanniella chromaiodes	791219	refseq		reference genome	
+GCA_965240405.1	B	Amoebophilaceae bacterium	Amoebophilaceae bacterium	899341	genbank		na	
+GCF_900660695.1	B	Mycoplasmopsis meleagridis	Mycoplasmopsis meleagridis	644173	refseq		reference genome	
+GCF_002441935.1	B	Mesoplasma lactucae ATCC 49193	Mesoplasma lactucae	837471	refseq		reference genome	
+GCF_000013185.1	B	Baumannia cicadellinicola str. Hc (Homalodisca coagulata)	Baumannia cicadellinicola	686194	refseq		na	
+GCF_900660525.1	B	Mycoplasmopsis bovigenitalium	Mycoplasmopsis bovigenitalium	841512	refseq		reference genome	
+GCF_000011745.1	B	Candidatus Blochmanniella pennsylvanica str. BPEN	Ca. Blochmanniella pennsylvanica	791654	refseq		reference genome	
+GCF_000093065.1	B	Candidatus Riesia pediculicola USDA	Ca. Riesia pediculicola	582127	refseq		reference genome	
+GCF_900476105.1	B	Mycoplasmopsis edwardii	Mycoplasmopsis edwardii	832213	refseq		reference genome	
+GCF_015100165.3	B	Candidatus Phytoplasma asiaticum	Ca. Phytoplasma asiaticum	614574	refseq		reference genome	
+GCF_003332325.1	B	[Mycoplasma] phocae	[Mycoplasma] phocae	814478	refseq		reference genome	
+GCA_015257785.3	B	Candidatus Nanogingivalaceae bacterium	Ca. Nanogingivalaceae bacterium	691584	genbank		na	
+GCF_000709555.1	B	Candidatus Walczuchella monophlebidarum	Ca. Walczuchella monophlebidarum	309299	refseq		reference genome	
+GCF_900660685.1	B	Mycoplasmopsis columbina	Mycoplasmopsis columbina	776661	refseq		reference genome	
+GCF_009856525.1	B	Neorickettsia findlayensis	Neorickettsia findlayensis	864092	refseq		reference genome	
+GCF_964059955.1	B	Sodalis-like secondary symbiont of Drepanosiphum platanoidis	Sodalis-like secondary	472091	refseq		reference genome	
+GCF_027925265.1	B	Hepatoplasma crinochetorum (SeqCode)	Hepatoplasma crinochetorum	643039	refseq		na	
+GCF_019668505.1	B	Borrelia miyamotoi	Borrelia miyamotoi	906165	refseq		reference genome	
+GCA_964239105.1	B	Serratia nevei	Serratia nevei	398873	genbank		na	
+GCF_951805245.1	B	Candidatus Cytomitobacter primus	Ca. Cytomitobacter primus	622378	refseq		reference genome	
+GCA_988139705.1	B	Candidatus Tayloriibacteriota bacterium	Ca. Tayloriibacteriota bacterium	939609	genbank		na	
+GCF_000397185.1	B	Strawberry lethal yellows phytoplasma (CPA) str. NZSb11	Strawberry lethal	959779	refseq		reference genome	
+GCF_004216495.1	B	Mycoplasmopsis phocirhinis	Mycoplasmopsis phocirhinis	865472	refseq		reference genome	
+GCF_024918955.1	B	Mesomycoplasma molare	Mesomycoplasma molare	869728	refseq		reference genome	
+GCF_000632985.1	B	Neorickettsia helminthoeca str. Oregon	Neorickettsia helminthoeca	884232	refseq		reference genome	
+GCF_000477415.1	B	Mycoplasma parvum str. Indiana	Mycoplasma parvum	564395	refseq		reference genome	
+GCF_030444335.1	C	Polaribacter huanghezhanensis	Polaribacter huanghezhanensis	2587874	refseq		reference genome	
+GCF_013177295.1	C	Actinomyces marmotae	Actinomyces marmotae	2419502	refseq		reference genome	
+GCA_002848005.2	C	Varibaculum cambriense	Varibaculum cambriense	2319563	genbank		na	
+GCF_007954605.1	C	Leuconostoc lactis	Leuconostoc lactis	1791608	refseq		reference genome	
+GCF_013177655.1	C	Campylobacter canadensis	Campylobacter canadensis	1923009	refseq		reference genome	
+GCA_963931015.1	C	Mordavella massiliensis	Mordavella massiliensis	2672647	genbank		na	
+GCF_046603965.1	C	Anaerofustis stercorihominis	Anaerofustis stercorihominis	2297660	refseq		na	
+GCF_041200005.1	C	Leptotrichia rugosa	Leptotrichia rugosa	2133651	refseq		reference genome	
+GCF_965601485.1	C	Novimethylotenera aquatica (SeqCode)	Novimethylotenera aquatica	2126250	refseq		na	
+GCF_000008625.1	C	Aquifex aeolicus VF5	Aquifex aeolicus	1590791	refseq		reference genome	
+GCF_000283595.1	C	Rickettsia japonica YH	Rickettsia japonica	1283087	refseq		reference genome	
+GCF_041199985.1	C	Leptotrichia alba	Leptotrichia alba	2508032	refseq		reference genome	
+GCF_000635915.2	C	Brevundimonas naejangsanensis	Brevundimonas naejangsanensis	2971535	refseq		na	
+GCF_003812505.1	C	Staphylococcus hominis	Staphylococcus hominis	2257431	refseq		reference genome	
+GCA_030583865.1	C	Thermodesulfobacteriota bacterium	Thermodesulfobacteriota bacterium	2751635	genbank		na	
+GCF_046603865.1	C	Alistipes putredinis	Alistipes putredinis	2576134	refseq		na	
+GCF_045348795.1	C	Peptoniphilus lacrimalis	Peptoniphilus lacrimalis	1675552	refseq		na	
+GCF_900476035.1	C	Aggregatibacter segnis ATCC 33393	Aggregatibacter segnis	2022832	refseq		reference genome	
+GCF_011302915.1	C	Thermomonas sp. HDW16	Thermomonas sp.	2795589	refseq		na	
+GCF_020736045.1	C	Haemophilus influenzae	Haemophilus influenzae	1890662	refseq		reference genome	
+GCF_001042675.1	C	Parascardovia denticolens DSM 10105 = JCM 12538	Parascardovia denticolens	1890857	refseq		reference genome	
+GCF_055381725.1	C	Desulfonauticus autotrophicus	Desulfonauticus autotrophicus	2265687	refseq		na	
+GCF_016598775.1	C	Actinomyces weissii	Actinomyces weissii	2564181	refseq		reference genome	
+GCF_000521725.1	C	Bibersteinia trehalosi USDA-ARS-USMARC-188	Bibersteinia trehalosi	2340975	refseq		reference genome	
+GCA_963931585.1	C	Corallococcus sp. CAG:1435	Corallococcus sp.	1591224	genbank		na	
+GCF_000020305.1	C	Anaplasma marginale str. Florida	Anaplasma marginale	1202435	refseq		reference genome	
+GCF_022369475.1	C	Campylobacter sp. RM12651	Campylobacter sp.	2187002	refseq		na	
+GCF_029982035.1	C	Candidatus Megaera polyxenophila	Ca. Megaera polyxenophila	2000552	refseq		reference genome	
+GCF_015602705.1	C	Acinetobacter lwoffii	Acinetobacter lwoffii	2993055	refseq		na	
+GCF_020535165.1	C	Carnobacterium viridans	Carnobacterium viridans	2585338	refseq		na	
+GCF_013046825.1	C	Turicibacter sanguinis	Turicibacter sanguinis	2999687	refseq		reference genome	
+GCF_030227225.2	C	Corynebacterium rhinophilum	Corynebacterium rhinophilum	2537705	refseq		reference genome	
+GCF_003054495.1	C	Carboxydocella thermautotrophica	Carboxydocella thermautotrophica	2743125	refseq		reference genome	
+GCA_059739765.1	C	Verrucomicrobiota bacterium	Verrucomicrobiota bacterium	2533314	genbank		na	
+GCF_054401105.1	C	Corynebacterium sp. S7	Corynebacterium sp.	2998337	refseq		na	
+GCA_988297385.1	C	Sutterella sp.	Sutterella sp.	2800716	genbank		na	
+GCA_988298975.1	C	Acutalibacteraceae bacterium	Acutalibacteraceae bacterium	2205481	genbank		na	
+GCF_004328535.1	C	Kocuria marina subsp. indica	Kocuria marina	2842604	refseq		na	
+GCF_019453995.1	C	Candidatus Rhabdochlamydia oedothoracis	Ca. Rhabdochlamydia oedothoracis	1918130	refseq		reference genome	
+GCA_988176995.1	C	Candidatus Acidiferrales bacterium	Ca. Acidiferrales bacterium	2046720	genbank		na	
+GCF_000400955.1	C	Spiroplasma syrphidicola EA-1	Spiroplasma syrphidicola	1107344	refseq		reference genome	
+GCF_021491915.1	C	Paracoccus everestensis	Paracoccus everestensis	2957008	refseq		reference genome	
+GCF_988238605.1	C	Pseudoflavonifractor gallinarum	Pseudoflavonifractor gallinarum	2979045	refseq		na	
+GCF_013267695.1	C	Streptococcus gallolyticus	Streptococcus gallolyticus	2258003	refseq		reference genome	
+GCF_000015345.1	C	Dichelobacter nodosus VCS1703A	Dichelobacter nodosus	1389350	refseq		reference genome	
+GCF_984569115.1	C	Gilliamella apicola	Gilliamella apicola	2971826	refseq		na	
+GCF_010365305.1	C	Staphylococcus ursi	Staphylococcus ursi	2896994	refseq		reference genome	
+GCF_055390565.1	C	Aminobacterium thunnarium	Aminobacterium thunnarium	2355962	refseq		reference genome	
+GCF_003932735.1	C	Rickettsiales endosymbiont of Stachyamoeba lipophora	Rickettsiales endosymbiont	1738386	refseq		reference genome	
+GCF_900187285.1	C	Veillonella rodentium	Veillonella rodentium	2041290	refseq		reference genome	
+GCF_000195555.1	C	Francisella hispaniensis	Francisella hispaniensis	1945310	refseq		reference genome	
+GCF_009905255.1	C	Thermoanaerobacterium aotearoense	Thermoanaerobacterium aotearoense	2668690	refseq		reference genome	
+GCF_030159915.1	C	Lentibacter algarum	Lentibacter algarum	2974279	refseq		na	
+GCF_038592975.1	C	Bacillus sp. FSL W7-1360	Bacillus sp.	2818672	refseq		na	
+GCF_000237205.1	C	Simkania negevensis Z	Simkania negevensis	2628375	refseq		reference genome	
+GCA_988303255.1	C	uncultured Lachnospiraceae bacterium	uncultured Lachnospiraceae	2904133	genbank		na	
+GCF_010537335.1	C	Amedibacterium intestinale	Amedibacterium intestinale	2488096	refseq		reference genome	
+GCF_001190745.1	C	Campylobacter gracilis	Campylobacter gracilis	2281652	refseq		reference genome	
+GCF_013181415.1	C	Ferrovum myxofaciens	Ferrovum myxofaciens	2673932	refseq		reference genome	
+GCF_052828485.1	C	Pasteurella testudinis	Pasteurella testudinis	2967397	refseq		na	
+GCF_020541265.1	C	Candidatus Profftia lariciata	Ca. Profftia lariciata	1206213	refseq		reference genome	
+GCF_001020955.1	C	Thioalkalivibrio versutus	Thioalkalivibrio versutus	2969361	refseq		reference genome	
+GCF_019048645.1	C	Streptococcus mutans	Streptococcus mutans	2019345	refseq		reference genome	
+GCA_061245475.1	C	Bipolaricaulia bacterium	Bipolaricaulia bacterium	1844731	genbank		na	
+GCF_001761545.1	C	Weissella soli	Weissella soli	1683184	refseq		reference genome	
+GCF_041735015.1	C	Campylobacter bilis	Campylobacter bilis	1461042	refseq		reference genome	
+GCA_030246985.1	C	Candidatus Nitricoxidivorans perseverans	Ca. Nitricoxidivorans perseverans	2704353	genbank		na	
+GCF_023380025.1	C	Sphingomonas glaciei	Sphingomonas glaciei	2880162	refseq		reference genome	
+GCA_061245225.1	C	Elusimicrobiales bacterium	Elusimicrobiales bacterium	1855261	genbank		na	
+GCF_027925085.1	C	Candidatus Borrelia fainii	Ca. Borrelia fainii	1195152	refseq		reference genome	
+GCF_050920755.1	C	Oligella sp. MSHR50489EDL	Oligella sp.	2743850	refseq		na	
+GCF_000632845.1	C	Ehrlichia japonica	Ehrlichia japonica	1148904	refseq		reference genome	
+GCA_988307555.1	C	Clostridia bacterium UC5.1-1D10	Clostridia bacterium	2934733	genbank		na	
+GCA_965225705.1	C	Maricaulaceae bacterium	Maricaulaceae bacterium	1696418	genbank		na	
+GCF_025558425.1	C	Staphylococcus dromedarii	Staphylococcus dromedarii	2195277	refseq		reference genome	
+GCF_014058425.1	C	Companilactobacillus pabuli	Companilactobacillus pabuli	2497143	refseq		reference genome	
+GCF_900187085.1	C	Streptococcus merionis	Streptococcus merionis	2384128	refseq		reference genome	
+GCF_036632915.2	C	Faecalibacterium taiwanense	Faecalibacterium taiwanense	2955389	refseq		reference genome	
+GCA_942492785.1	C	Candidatus Electronema aureum	Ca. Electronema aureum	2938053	genbank		na	
+GCF_044813075.1	C	Kytococcus sedentarius	Kytococcus sedentarius	2614870	refseq		reference genome	
+GCF_030758635.1	C	Gilliamella apis	Gilliamella apis	2447942	refseq		reference genome	
+GCA_988178195.1	C	Terriglobales bacterium	Terriglobales bacterium	2361376	genbank		na	
+GCF_056032965.2	C	Aceticella sp. 75b-Ac	Aceticella sp.	2104404	refseq		na	
+GCF_988239865.1	C	Megasphaera sp. NM10	Megasphaera sp.	2454008	refseq		na	
+GCA_963663305.1	C	Candidatus Altimarinota bacterium	Ca. Altimarinota bacterium	1931645	genbank		na	
+GCA_900155405.1	C	Negativicoccus massiliensis	Negativicoccus massiliensis	1360589	genbank		na	
+GCF_023921165.1	C	Aquirufa antheringensis	Aquirufa antheringensis	2453534	refseq		reference genome	
+GCF_900478035.1	C	Corynebacterium renale	Corynebacterium renale	2335089	refseq		reference genome	
+GCF_000305935.1	C	Thermacetogenium phaeum DSM 12270	Thermacetogenium phaeum	2939057	refseq		reference genome	
+GCF_035990065.1	C	Kocuria rhizophila	Kocuria rhizophila	2735685	refseq		reference genome	
+GCF_000015585.1	C	Halorhodospira halophila SL1	Halorhodospira halophila	2678452	refseq		reference genome	
+GCF_040435965.1	C	Lactiplantibacillus plantarum	Lactiplantibacillus plantarum	2981956	refseq		na	
+GCF_000479335.1	C	Streptococcus ilei	Streptococcus ilei	1992567	refseq		reference genome	
+GCF_000212375.1	C	Porphyromonas asaccharolytica DSM 20707	Porphyromonas asaccharolytica	2186370	refseq		reference genome	
+GCF_025149465.1	C	Thomasclavelia spiroformis DSM 1552	Thomasclavelia spiroformis	2528470	refseq		reference genome	
+GCF_000974685.2	C	Ferriphaselus amnicola	Ferriphaselus amnicola	2717229	refseq		reference genome	
+GCF_012222965.1	C	Allofrancisella inopinata	Allofrancisella inopinata	1750491	refseq		reference genome	
+GCF_014879295.1	C	Lentilactobacillus parabuchneri	Lentilactobacillus parabuchneri	2530379	refseq		reference genome	
+GCF_003606345.3	C	Bartonella krasnovii	Bartonella krasnovii	2186621	refseq		reference genome	
+GCF_050500285.1	C	Fructilactobacillus sp. Tb1	Fructilactobacillus sp.	1697064	refseq		na	
+GCF_000024505.1	C	Anaplasma centrale str. Israel	Anaplasma centrale	1206806	refseq		reference genome	
+GCF_023299185.1	C	Vagococcus lutrae	Vagococcus lutrae	2081978	refseq		reference genome	
+GCF_025985205.1	C	Moraxella bovis	Moraxella bovis	2807142	refseq		reference genome	
+GCF_062050979.1	C	Helcococcus sp. HG-01	Helcococcus sp.	1742955	refseq		na	
+GCF_016128095.1	C	Streptococcus dysgalactiae	Streptococcus dysgalactiae	2174327	refseq		reference genome	
+GCA_040954445.1	C	Burkholderia sp.	Burkholderia sp.	2503222	genbank		na	
+GCF_055379195.1	C	Salinicoccus jeotgali	Salinicoccus jeotgali	2415800	refseq		reference genome	
+GCF_057838485.1	C	Epilithonimonas sp. KH_059	Epilithonimonas sp.	2350154	refseq		na	
+GCF_051200845.1	C	Tenacibaculum sp. A30	Tenacibaculum sp.	2870669	refseq		na	
+GCF_982374745.1	C	Marinilactibacillus psychrotolerans	Marinilactibacillus psychrotolerans	2554702	refseq		na	
+GCA_965277835.1	C	Candidatus Arcticimaribacter sp.	Ca. Arcticimaribacter sp.	2182105	genbank		na	
+GCA_963695385.1	C	uncultured Coriobacteriia bacterium	uncultured Coriobacteriia	2668373	genbank		na	
+GCF_023646285.2	C	Helicobacter colisuis	Helicobacter colisuis	1604337	refseq		reference genome	
+GCF_900636475.1	C	Streptococcus anginosus	Streptococcus anginosus	1953654	refseq		reference genome	
+GCF_018687595.1	C	Polynucleobacter paludilacus	Polynucleobacter paludilacus	1670875	refseq		reference genome	
+GCF_000018205.1	C	Rickettsia akari str. Hartford	Rickettsia akari	1231060	refseq		reference genome	
+GCF_001293125.1	C	Lawsonella clevelandensis	Lawsonella clevelandensis	1860551	refseq		reference genome	
+GCF_000012765.1	C	Mycoplasma capricolum subsp. capricolum ATCC 27343	Mycoplasma capricolum	1010023	refseq		reference genome	
+GCF_000012145.1	C	Rickettsia felis Marseille-URRWFXCal2	Rickettsia felis	1587240	refseq		reference genome	
+GCF_048961765.1	C	Furfurilactobacillus cerevisiae	Furfurilactobacillus cerevisiae	2998293	refseq		reference genome	
+GCA_004010835.2	C	Oenococcus sp. UCMA 16435	Oenococcus sp.	2030442	genbank		na	
+GCF_006542685.1	C	Alistipes dispar	Alistipes dispar	2962376	refseq		reference genome	
+GCA_062122892.1	C	Acinetobacter johnsonii	Acinetobacter johnsonii	2615973	genbank		na	
+GCF_002795865.1	C	Qipengyuania seohaensis	Qipengyuania seohaensis	2942673	refseq		reference genome	
+GCF_020447105.2	C	Demequina sp. TMPB413	Demequina sp.	2920349	refseq		na	
+GCF_041504385.1	C	Fervidobacterium gondwanense	Fervidobacterium gondwanense	2176180	refseq		reference genome	
+GCA_988141885.1	C	Candidatus Dormiibacterota bacterium	Ca. Dormiibacterota bacterium	2507071	genbank		na	
+GCF_965228985.1	C	Oceanicaulis sp.	Oceanicaulis sp.	2921755	refseq		na	
+GCF_027946175.1	C	Nitratiruptor tergarcus DSM 16512	Nitratiruptor tergarcus	1940884	refseq		reference genome	
+GCF_940143175.1	C	Erysipelothrix amsterdamensis	Erysipelothrix amsterdamensis	1908712	refseq		reference genome	
+GCF_043161975.1	C	Corynebacterium lehmanniae	Corynebacterium lehmanniae	2552120	refseq		reference genome	
+GCF_062119827.1	C	Gallibacterium anatis	Gallibacterium anatis	2901817	refseq		na	
+GCF_023035795.1	C	Borrelia nietonii YOR	Borrelia nietonii	1579967	refseq		reference genome	
+GCA_963703185.1	C	uncultured Parachlamydiaceae bacterium	uncultured Parachlamydiaceae	2668820	genbank		na	
+GCF_061246175.1	C	Caldimicrobium sp.	Caldimicrobium sp.	1845393	refseq		na	
+GCF_036320655.1	C	Porphyromonas pogonae	Porphyromonas pogonae	2916423	refseq		reference genome	
+GCF_900635775.1	C	Avibacterium volantium	Avibacterium volantium	2230476	refseq		reference genome	
+GCF_054331775.1	C	Limosilactobacillus ingluviei	Limosilactobacillus ingluviei	2037683	refseq		na	
+GCF_000981525.1	C	Pseudolactococcus piscium MKFS47	Pseudolactococcus piscium	2503066	refseq		na	
+GCF_046523945.1	C	Faucicola mancuniensis	Faucicola mancuniensis	2740046	refseq		reference genome	
+GCF_052161755.1	C	Umbribacter vaginalis	Umbribacter vaginalis	1684873	refseq		reference genome	
+GCF_013377215.1	C	Mannheimia granulomatis	Mannheimia granulomatis	2334743	refseq		na	
+GCF_009936215.1	C	Athalassotoga saccharophila	Athalassotoga saccharophila	2044999	refseq		reference genome	
+GCF_012276695.1	C	Candidatus Pelagibacter giovannonii	Ca. Pelagibacter giovannonii	1365705	refseq		reference genome	
+GCF_049478495.1	C	Mycoplasma sp. P36-A1	Mycoplasma sp.	1966006	refseq		na	
+GCF_003346815.1	C	Halarcobacter bivalviorum	Halarcobacter bivalviorum	2684688	refseq		reference genome	
+GCA_963666205.1	C	Synergistales bacterium	Synergistales bacterium	2948783	genbank		na	
+GCF_024453815.1	C	Corynebacterium pseudogenitalium	Corynebacterium pseudogenitalium	2389603	refseq		reference genome	
+GCF_003721225.2	C	Acidithiobacillus sulfuriphilus	Acidithiobacillus sulfuriphilus	2887944	refseq		reference genome	
+GCF_047730175.1	C	Candidatus Marifrigoribacter sp. Uisw_064	Ca. Marifrigoribacter sp.	2860992	refseq		na	
+TIERE_50kb_r1	E	E. coli fragmented N50~50kb rep1	TierE 50000	4641652	simulated		artifact_control	
+TIERE_50kb_r2	E	E. coli fragmented N50~50kb rep2	TierE 50000	4641652	simulated		artifact_control	
+TIERE_20kb_r1	E	E. coli fragmented N50~20kb rep1	TierE 20000	4641652	simulated		artifact_control	
+TIERE_20kb_r2	E	E. coli fragmented N50~20kb rep2	TierE 20000	4641652	simulated		artifact_control	
+TIERE_5kb_r1	E	E. coli fragmented N50~5kb rep1	TierE 5000	4641652	simulated		artifact_control	
+TIERE_5kb_r2	E	E. coli fragmented N50~5kb rep2	TierE 5000	4641652	simulated		artifact_control	
+TIERE_2kb_r1	E	E. coli fragmented N50~2kb rep1	TierE 2000	4641266	simulated		artifact_control	
+TIERE_2kb_r2	E	E. coli fragmented N50~2kb rep2	TierE 2000	4641352	simulated		artifact_control	
+GCF_000005845.2	D	Escherichia coli K-12 MG1655	Escherichia coli K-12 MG1655		refseq		control	
+GCF_000009045.1	D	Bacillus subtilis 168	Bacillus subtilis 168		refseq		control	
+GCF_000006765.1	D	Pseudomonas aeruginosa PAO1	Pseudomonas aeruginosa PAO1		refseq		control	
+GCF_000195955.2	D	Mycobacterium tuberculosis H37Rv	Mycobacterium tuberculosis H37Rv		refseq		control	
+GCF_000008865.2	D	Escherichia coli O157:H7 Sakai	Escherichia coli O157:H7 Sakai		refseq		control	
+GCF_000013425.1	D	Staphylococcus aureus NCTC 8325	Staphylococcus aureus NCTC 8325		refseq		control	
+GCF_000007265.1	D	Streptococcus agalactiae 2603V/R	Streptococcus agalactiae 2603V/R		refseq		control	
+GCF_000020225.1	D	Akkermansia muciniphila ATCC BAA-835	Akkermansia muciniphila ATCC BAA-835		refseq		control	
+GCF_000012345.1	D	Candidatus Pelagibacter ubique HTCC1062	Candidatus Pelagibacter ubique HTCC1062		refseq		control	
+GCF_000011065.1	D	Bacteroides thetaiotaomicron VPI-5482	Bacteroides thetaiotaomicron VPI-5482		refseq		control	
+GCF_000016965.1	D	Clostridium beijerinckii NCIMB 8052	Clostridium beijerinckii NCIMB 8052		refseq		control	
+GCF_000006865.1	D	Lactococcus lactis subsp. lactis Il1403	Lactococcus lactis subsp. lactis Il1403		refseq		control	
+GCF_000011765.1	D	Streptococcus pyogenes MGAS5005	Streptococcus pyogenes MGAS5005		refseq		control	
+GCF_000091665.1	F	Methanocaldococcus jannaschii DSM 2661	Methanocaldococcus jannaschii DSM 2661		refseq		control	
+TIERG_5845_95pct_r1	G	E. coli K-12 95% recovered rep1	TierG GCF_000005845.2 0.95	4416652	simulated		incompleteness_control	0.9515
+TIERG_5845_95pct_r2	G	E. coli K-12 95% recovered rep2	TierG GCF_000005845.2 0.95	4416652	simulated		incompleteness_control	0.9515
+TIERG_5845_95pct_r3	G	E. coli K-12 95% recovered rep3	TierG GCF_000005845.2 0.95	4416652	simulated		incompleteness_control	0.9515
+TIERG_5845_90pct_r1	G	E. coli K-12 90% recovered rep1	TierG GCF_000005845.2 0.9	4166652	simulated		incompleteness_control	0.8977
+TIERG_5845_90pct_r2	G	E. coli K-12 90% recovered rep2	TierG GCF_000005845.2 0.9	4175000	simulated		incompleteness_control	0.8995
+TIERG_5845_90pct_r3	G	E. coli K-12 90% recovered rep3	TierG GCF_000005845.2 0.9	4166652	simulated		incompleteness_control	0.8977
+TIERG_5845_85pct_r1	G	E. coli K-12 85% recovered rep1	TierG GCF_000005845.2 0.85	3950000	simulated		incompleteness_control	0.8510
+TIERG_5845_85pct_r2	G	E. coli K-12 85% recovered rep2	TierG GCF_000005845.2 0.85	3950000	simulated		incompleteness_control	0.8510
+TIERG_5845_85pct_r3	G	E. coli K-12 85% recovered rep3	TierG GCF_000005845.2 0.85	3941652	simulated		incompleteness_control	0.8492
+TIERG_5845_80pct_r1	G	E. coli K-12 80% recovered rep1	TierG GCF_000005845.2 0.8	3716652	simulated		incompleteness_control	0.8007
+TIERG_5845_80pct_r2	G	E. coli K-12 80% recovered rep2	TierG GCF_000005845.2 0.8	3716652	simulated		incompleteness_control	0.8007
+TIERG_5845_80pct_r3	G	E. coli K-12 80% recovered rep3	TierG GCF_000005845.2 0.8	3716652	simulated		incompleteness_control	0.8007
+TIERG_5845_70pct_r1	G	E. coli K-12 70% recovered rep1	TierG GCF_000005845.2 0.7	3241652	simulated		incompleteness_control	0.6984
+TIERG_5845_70pct_r2	G	E. coli K-12 70% recovered rep2	TierG GCF_000005845.2 0.7	3241652	simulated		incompleteness_control	0.6984
+TIERG_5845_70pct_r3	G	E. coli K-12 70% recovered rep3	TierG GCF_000005845.2 0.7	3241652	simulated		incompleteness_control	0.6984
+TIERG_1975_95pct_r1	G	Ca. Uzinura diaspidicola 95% recovered rep1	TierG GCF_000331975.1 0.95	247627	simulated		incompleteness_control	0.9400
+TIERG_1975_95pct_r2	G	Ca. Uzinura diaspidicola 95% recovered rep2	TierG GCF_000331975.1 0.95	247596	simulated		incompleteness_control	0.9399
+TIERG_1975_95pct_r3	G	Ca. Uzinura diaspidicola 95% recovered rep3	TierG GCF_000331975.1 0.95	247596	simulated		incompleteness_control	0.9399
+TIERG_1975_90pct_r1	G	Ca. Uzinura diaspidicola 90% recovered rep1	TierG GCF_000331975.1 0.9	242328	simulated		incompleteness_control	0.9199
+TIERG_1975_90pct_r2	G	Ca. Uzinura diaspidicola 90% recovered rep2	TierG GCF_000331975.1 0.9	237091	simulated		incompleteness_control	0.9000
+TIERG_1975_90pct_r3	G	Ca. Uzinura diaspidicola 90% recovered rep3	TierG GCF_000331975.1 0.9	237091	simulated		incompleteness_control	0.9000
+TIERG_1975_85pct_r1	G	Ca. Uzinura diaspidicola 85% recovered rep1	TierG GCF_000331975.1 0.85	221256	simulated		incompleteness_control	0.8399
+TIERG_1975_85pct_r2	G	Ca. Uzinura diaspidicola 85% recovered rep2	TierG GCF_000331975.1 0.85	221287	simulated		incompleteness_control	0.8400
+TIERG_1975_85pct_r3	G	Ca. Uzinura diaspidicola 85% recovered rep3	TierG GCF_000331975.1 0.85	221256	simulated		incompleteness_control	0.8399
+TIERG_1975_80pct_r1	G	Ca. Uzinura diaspidicola 80% recovered rep1	TierG GCF_000331975.1 0.8	210751	simulated		incompleteness_control	0.8000
+TIERG_1975_80pct_r2	G	Ca. Uzinura diaspidicola 80% recovered rep2	TierG GCF_000331975.1 0.8	210751	simulated		incompleteness_control	0.8000
+TIERG_1975_80pct_r3	G	Ca. Uzinura diaspidicola 80% recovered rep3	TierG GCF_000331975.1 0.8	210720	simulated		incompleteness_control	0.7999
+TIERG_1975_70pct_r1	G	Ca. Uzinura diaspidicola 70% recovered rep1	TierG GCF_000331975.1 0.7	189648	simulated		incompleteness_control	0.7199
+TIERG_1975_70pct_r2	G	Ca. Uzinura diaspidicola 70% recovered rep2	TierG GCF_000331975.1 0.7	189648	simulated		incompleteness_control	0.7199
+TIERG_1975_70pct_r3	G	Ca. Uzinura diaspidicola 70% recovered rep3	TierG GCF_000331975.1 0.7	184411	simulated		incompleteness_control	0.7000
